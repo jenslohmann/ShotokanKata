@@ -426,9 +426,10 @@ class QuizDataService: ObservableObject {
     private func generateKataTechniqueQuestions(with availableKata: [Kata]) -> [QuizQuestion] {
         var questions: [QuizQuestion] = []
 
-        // Collect all unique techniques from all kata for generating distractors
+        // Collect all unique techniques from all kata for generating distractors.
+        // Spellings of the same technique (see answerKey) count as one.
         // Filter out ceremonial moves (Rei)
-        var allTechniques: Set<String> = []
+        var techniquesByKey: [String: String] = [:]
         for kata in availableKata {
             for move in kata.moves {
                 // Skip ceremonial moves
@@ -436,11 +437,14 @@ class QuizDataService: ObservableObject {
                     continue
                 }
                 for subMove in move.subMoves {
-                    allTechniques.insert(subMove.technique)
+                    let key = Self.answerKey(subMove.technique)
+                    if techniquesByKey[key] == nil {
+                        techniquesByKey[key] = subMove.technique
+                    }
                 }
             }
         }
-        let techniqueArray = Array(allTechniques)
+        let techniqueArray = Array(techniquesByKey.values)
 
         // Need at least 5 techniques to generate meaningful questions (1 correct + 4 distractors)
         guard techniqueArray.count >= 5 else {
@@ -463,8 +467,9 @@ class QuizDataService: ObservableObject {
                 guard let firstSubMove = move.subMoves.first else { continue }
                 let correctTechnique = firstSubMove.technique
 
-                // Generate 4 incorrect options from other techniques
-                let otherTechniques = techniqueArray.filter { $0 != correctTechnique }
+                // Generate 4 incorrect options from other techniques (never another spelling of the correct one)
+                let correctKey = Self.answerKey(correctTechnique)
+                let otherTechniques = techniqueArray.filter { Self.answerKey($0) != correctKey }
 
                 // Ensure we have enough techniques for distractors
                 guard otherTechniques.count >= 4 else {
@@ -508,9 +513,10 @@ class QuizDataService: ObservableObject {
     private func generateKataStanceQuestions(with availableKata: [Kata]) -> [QuizQuestion] {
         var questions: [QuizQuestion] = []
 
-        // Collect all unique stances from all kata for generating distractors
+        // Collect all unique stances from all kata for generating distractors.
+        // Spellings of the same stance (see answerKey) count as one.
         // Filter out ceremonial moves (Rei)
-        var allStances: Set<String> = []
+        var stancesByKey: [String: String] = [:]
         for kata in availableKata {
             for move in kata.moves {
                 // Skip ceremonial moves
@@ -518,11 +524,14 @@ class QuizDataService: ObservableObject {
                     continue
                 }
                 for subMove in move.subMoves {
-                    allStances.insert(subMove.stance)
+                    let key = Self.answerKey(subMove.stance)
+                    if stancesByKey[key] == nil {
+                        stancesByKey[key] = subMove.stance
+                    }
                 }
             }
         }
-        let stanceArray = Array(allStances)
+        let stanceArray = Array(stancesByKey.values)
 
         // Need at least 5 stances to generate meaningful questions (1 correct + 4 distractors)
         guard stanceArray.count >= 5 else {
@@ -545,8 +554,9 @@ class QuizDataService: ObservableObject {
                 guard let firstSubMove = move.subMoves.first else { continue }
                 let correctStance = firstSubMove.stance
 
-                // Generate 4 incorrect options from other stances
-                let otherStances = stanceArray.filter { $0 != correctStance }
+                // Generate 4 incorrect options from other stances (never another spelling of the correct one)
+                let correctKey = Self.answerKey(correctStance)
+                let otherStances = stanceArray.filter { Self.answerKey($0) != correctKey }
 
                 // Ensure we have enough stances for distractors
                 guard otherStances.count >= 4 else {
@@ -584,6 +594,23 @@ class QuizDataService: ObservableObject {
 
         print("Generated \(questions.count) kata stance questions")
         return questions
+    }
+
+    /// Key that decides whether two technique or stance names are the same answer.
+    ///
+    /// Ignores case, diacritics, hyphens versus spaces, punctuation and a trailing "-dachi", so
+    /// "Migi-ashi mae kōsa" and "Migi-ashi mae kōsa-dachi", or "Hidari mae-geri keage" and
+    /// "Hidari mae-geri-keage", count as one answer.
+    static func answerKey(_ name: String) -> String {
+        let folded = name.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: nil)
+        var key = folded
+            .components(separatedBy: CharacterSet.alphanumerics.inverted)
+            .filter { !$0.isEmpty }
+            .joined(separator: " ")
+        if key.hasSuffix(" dachi") {
+            key.removeLast(" dachi".count)
+        }
+        return key
     }
 }
 

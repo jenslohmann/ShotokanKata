@@ -79,39 +79,19 @@ struct ClickableVocabularyText: View {
             return attributedString
         }
 
-        // Sort terms by length (longest first) to handle overlapping terms correctly
-        let sortedTerms = vocabularyTerms.sorted { $0.term.count > $1.term.count }
+        let characters = attributedString.characters
+        for match in VocabularyMatcher.matches(in: text, terms: vocabularyTerms) {
+            let lower = characters.index(characters.startIndex, offsetBy: match.range.lowerBound)
+            let upper = characters.index(lower, offsetBy: match.range.count)
+            let range = lower..<upper
 
-        for term in sortedTerms {
-            let termVariations = getTermVariations(for: term)
+            // Style the vocabulary term
+            attributedString[range].foregroundColor = highlightColor ?? .japaneseRed
+            attributedString[range].font = .body.weight(.bold)
 
-            for variation in termVariations {
-                var searchRange = attributedString.startIndex..<attributedString.endIndex
-
-                while searchRange.lowerBound < attributedString.endIndex {
-                    if let range = attributedString[searchRange].range(of: variation, options: [.caseInsensitive, .diacriticInsensitive]) {
-                        if isWholeWordMatch(range: range, in: attributedString) {
-                            // Style the vocabulary term
-                            attributedString[range].foregroundColor = highlightColor ?? .japaneseRed
-                            attributedString[range].font = .body.weight(.bold)
-
-                            // Add clickable link using custom URL scheme
-                            if let url = URL(string: "vocabulary://\(term.id)") {
-                                attributedString[range].link = url
-                            }
-
-                            break // Found this variation, move to next term
-                        }
-
-                        if range.upperBound < attributedString.endIndex {
-                            searchRange = range.upperBound..<attributedString.endIndex
-                        } else {
-                            break
-                        }
-                    } else {
-                        break
-                    }
-                }
+            // Add clickable link using custom URL scheme
+            if let url = URL(string: "vocabulary://\(match.termId)") {
+                attributedString[range].link = url
             }
         }
 
@@ -133,50 +113,108 @@ struct ClickableVocabularyText: View {
 
         presentedTerm = term
     }
+}
 
-    private func isWholeWordMatch(range: Range<AttributedString.Index>, in attributedString: AttributedString) -> Bool {
-        let wordCharacterSet = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: "-"))
+// MARK: - Vocabulary Matching
 
-        if range.lowerBound > attributedString.startIndex {
-            let beforeIndex = attributedString.index(range.lowerBound, offsetByCharacters: -1)
-            let beforeRange = beforeIndex..<range.lowerBound
-            if let char = attributedString[beforeRange].characters.first {
-                if char.unicodeScalars.allSatisfy(wordCharacterSet.contains) {
-                    return false
-                }
-            }
-        }
+/// Finds vocabulary terms in a text.
+///
+/// - Matching ignores case and diacritics, so "kosa-dachi" finds "Kōsa-dachi".
+/// - Only whole words match, and a hyphen counts as part of a word, so "Uke" is not found inside
+///   "age-uke". The hyphens in the kata data therefore decide how words group: "Hidari ashi-dachi"
+///   links Hidari + Ashi-dachi, while "Hidari-ashi zenkutsu" links Hidari-ashi + Zenkutsu.
+/// - Exact spellings are matched first. A second, tolerant pass then treats hyphens and spaces as the
+///   same, so "empi uchi" still finds "Empi-uchi" and "Hiza-age-ate" finds "Hiza age-ate".
+/// - Longer terms are matched before shorter ones, text that is already linked is never linked again,
+///   and each term is linked at most once (its first occurrence).
+struct VocabularyMatcher {
+    struct Match: Equatable {
+        let termId: Int
+        /// Range in `Character` offsets of the text.
+        let range: Range<Int>
+    }
 
-        if range.upperBound < attributedString.endIndex {
-            let afterIndex = attributedString.index(range.upperBound, offsetByCharacters: 1)
-            if afterIndex <= attributedString.endIndex {
-                let afterRange = range.upperBound..<afterIndex
-                if let char = attributedString[afterRange].characters.first {
-                    if char.unicodeScalars.allSatisfy(wordCharacterSet.contains) {
-                        return false
+    static func matches(in text: String, terms: [VocabularyTerm]) -> [Match] {
+        let characters = Array(text)
+        guard !characters.isEmpty else { return [] }
+
+        // Longest terms first, so a compound wins over its parts
+        let sortedTerms = terms.sorted { $0.term.count > $1.term.count }
+
+        var linked = [Bool](repeating: false, count: characters.count)
+        var linkedTermIds = Set<Int>()
+        var result: [Match] = []
+
+        for tolerant in [false, true] {
+            let foldedText = characters.map { fold($0, tolerant: tolerant) }
+
+            for term in sortedTerms where !linkedTermIds.contains(term.id) {
+                for variation in variations(of: term) {
+                    // The tolerant pass only differs for terms containing a hyphen or space
+                    if tolerant && !variation.contains(where: { $0 == "-" || $0.isWhitespace }) {
+                        continue
+                    }
+                    let pattern = variation.map { fold($0, tolerant: tolerant) }
+                    if let range = firstMatch(of: pattern, in: foldedText, characters: characters, linked: linked) {
+                        for index in range { linked[index] = true }
+                        linkedTermIds.insert(term.id)
+                        result.append(Match(termId: term.id, range: range))
+                        break
                     }
                 }
             }
         }
 
-        return true
+        return result.sorted { $0.range.lowerBound < $1.range.lowerBound }
     }
 
-    private func getTermVariations(for term: VocabularyTerm) -> [String] {
-        var variations: [String] = []
-        variations.append(term.term)
-        variations.append(term.term.lowercased())
-        variations.append(term.term.capitalized)
-
+    /// The spellings a term can appear with: romanized, Japanese and hiragana.
+    private static func variations(of term: VocabularyTerm) -> [String] {
+        var variations = [term.term]
         if !term.japaneseName.isEmpty && term.japaneseName != term.term {
             variations.append(term.japaneseName)
         }
-
-        if !term.hiraganaName.isEmpty {
+        if !term.hiraganaName.isEmpty && !variations.contains(term.hiraganaName) {
             variations.append(term.hiraganaName)
         }
+        return variations.filter { !$0.isEmpty }
+    }
 
-        return Array(Set(variations)).filter { !$0.isEmpty }
+    /// One character without case and diacritics; in the tolerant pass hyphens and whitespace become a space.
+    private static func fold(_ character: Character, tolerant: Bool) -> String {
+        if tolerant && (character == "-" || character.isWhitespace) {
+            return " "
+        }
+        return String(character).folding(options: [.caseInsensitive, .diacriticInsensitive], locale: nil)
+    }
+
+    private static func firstMatch(of pattern: [String], in foldedText: [String], characters: [Character], linked: [Bool]) -> Range<Int>? {
+        guard !pattern.isEmpty, pattern.count <= foldedText.count else { return nil }
+
+        for start in 0...(foldedText.count - pattern.count) {
+            let end = start + pattern.count
+            guard foldedText[start..<end].elementsEqual(pattern),
+                  !linked[start..<end].contains(true),
+                  isWholeWord(start: start, end: end, in: characters) else {
+                continue
+            }
+            return start..<end
+        }
+        return nil
+    }
+
+    private static func isWholeWord(start: Int, end: Int, in characters: [Character]) -> Bool {
+        if start > 0 && isWordCharacter(characters[start - 1]) {
+            return false
+        }
+        if end < characters.count && isWordCharacter(characters[end]) {
+            return false
+        }
+        return true
+    }
+
+    private static func isWordCharacter(_ character: Character) -> Bool {
+        character == "-" || character.isLetter || character.isNumber
     }
 }
 
