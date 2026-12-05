@@ -156,6 +156,8 @@
 "vocabulary.detail.definition" = "Definition";
 "vocabulary.detail.breakdown" = "Japanese Component Breakdown";
 "vocabulary.detail.category" = "Category";
+"vocabulary.detail.used_in" = "Used In";
+"vocabulary.detail.also_spelled" = "Also: %@";
 "vocabulary.term_count" = "%d terms";
 
 /* Vocabulary Categories */

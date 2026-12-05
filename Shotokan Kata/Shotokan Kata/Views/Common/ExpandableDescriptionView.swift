@@ -28,7 +28,7 @@ struct ExpandableDescriptionView: View {
                 VStack(alignment: .leading, spacing: 0) {
                     if vocabularyTerms.isEmpty {
                         // Fallback to plain text if no vocabulary terms provided
-                        Text(description)
+                        Text(VocabularyEscape.displayText(description))
                             .font(.body)
                             .foregroundColor(.primary)
                             .lineLimit(isExpanded ? nil : 2)
@@ -44,7 +44,7 @@ struct ExpandableDescriptionView: View {
                             )
                             .background(
                                 // Hidden full-height text to measure intrinsic size
-                                Text(description)
+                                Text(VocabularyEscape.displayText(description))
                                     .font(.body)
                                     .fixedSize(horizontal: false, vertical: true)
                                     .hidden()
@@ -97,7 +97,7 @@ struct ExpandableDescriptionView: View {
                         )
                         .background(
                             // Hidden full-height text to measure intrinsic size
-                            Text(description)
+                            Text(VocabularyEscape.displayText(description))
                                 .font(.body)
                                 .fixedSize(horizontal: false, vertical: true)
                                 .hidden()

@@ -40,7 +40,7 @@ struct VocabularyTermRowView: View {
                     SpeakButton(text: term.hiraganaName)
                 }
 
-                Text(term.shortDescription)
+                Text(VocabularyEscape.displayText(term.shortDescription))
                     .font(.body)
                     .foregroundColor(.secondary)
                     .lineLimit(2)

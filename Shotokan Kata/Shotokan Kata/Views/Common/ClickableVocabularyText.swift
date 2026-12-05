@@ -24,7 +24,7 @@ struct ClickableVocabularyText: View {
     var body: some View {
         if vocabularyTerms.isEmpty {
             // Simple text without vocabulary highlighting
-            Text(text)
+            Text(VocabularyEscape.displayText(text))
                 .textSelection(.enabled)
                 .contentShape(Rectangle())
                 .lineLimit(lineLimit)
@@ -67,7 +67,8 @@ struct ClickableVocabularyText: View {
     }
 
     private func buildAttributedStringWithLinks() -> AttributedString {
-        var attributedString = AttributedString(text)
+        // Escape markers ("~ude") are not displayed; match ranges refer to the displayed text
+        var attributedString = AttributedString(VocabularyEscape.displayText(text))
 
         // Apply base color to all text first, if specified
         if let baseColor = baseColor {
@@ -115,62 +116,126 @@ struct ClickableVocabularyText: View {
     }
 }
 
+// MARK: - Escaping Non-Japanese Words
+
+/// Marks words in the data that must not link to the vocabulary.
+///
+/// An ordinary English or Danish word that is spelled like a vocabulary term can be written with a
+/// leading "~" in the data, e.g. "Knytnæven bliver ~ude" (Danish "ude" = outside, not Japanese
+/// ude = arm). The word is never linked, and the "~" is never displayed. A "~" that is not directly
+/// followed by a letter (e.g. "~50 seconds") is shown as it is.
+///
+/// Use `displayText(_:)` wherever such a text is shown without `ClickableVocabularyText`.
+enum VocabularyEscape {
+    static let marker: Character = "~"
+
+    /// The text as it is displayed: escape markers removed.
+    static func displayText(_ text: String) -> String {
+        guard text.contains(marker) else { return text }
+        return String(parse(text).characters)
+    }
+
+    /// The displayed characters, and for each whether it belongs to an escaped word.
+    static func parse(_ text: String) -> (characters: [Character], escaped: [Bool]) {
+        let raw = Array(text)
+        var characters: [Character] = []
+        var escaped: [Bool] = []
+        characters.reserveCapacity(raw.count)
+        escaped.reserveCapacity(raw.count)
+
+        var inEscapedWord = false
+        var index = 0
+        while index < raw.count {
+            let character = raw[index]
+            if character == marker && index + 1 < raw.count && raw[index + 1].isLetter {
+                // Drop the marker; the word that follows is escaped
+                inEscapedWord = true
+                index += 1
+                continue
+            }
+            if inEscapedWord && !isVocabularyWordCharacter(character) {
+                inEscapedWord = false
+            }
+            characters.append(character)
+            escaped.append(inEscapedWord)
+            index += 1
+        }
+        return (characters, escaped)
+    }
+}
+
+/// Letters, digits and the hyphen form words; a hyphenated compound such as "age-uke" is one word.
+private func isVocabularyWordCharacter(_ character: Character) -> Bool {
+    character == "-" || character.isLetter || character.isNumber
+}
+
 // MARK: - Vocabulary Matching
 
 /// Finds vocabulary terms in a text.
 ///
+/// - Words escaped with "~" (see `VocabularyEscape`) are never linked.
 /// - Matching ignores case and diacritics, so "kosa-dachi" finds "Kōsa-dachi".
 /// - Only whole words match, and a hyphen counts as part of a word, so "Uke" is not found inside
 ///   "age-uke". The hyphens in the kata data therefore decide how words group: "Hidari ashi-dachi"
 ///   links Hidari + Ashi-dachi, while "Hidari-ashi zenkutsu" links Hidari-ashi + Zenkutsu.
-/// - Exact spellings are matched first. A second, tolerant pass then treats hyphens and spaces as the
-///   same, so "empi uchi" still finds "Empi-uchi" and "Hiza-age-ate" finds "Hiza age-ate".
-/// - Longer terms are matched before shorter ones, text that is already linked is never linked again,
-///   and each term is linked at most once (its first occurrence).
+/// - Hyphens and spaces count as the same inside a term, so "mae empi-uchi" finds "Mae-empi-uchi" and
+///   "Hiza-age-ate" finds "Hiza age-ate". For each term the exact spelling is tried first.
+/// - Longer terms are matched before shorter ones, so "yoko-geri keage" links Yoko-geri-keage rather
+///   than Yoko-geri + Keage. Text that is already linked is never linked again, and each term is
+///   linked at most once (its first occurrence).
 struct VocabularyMatcher {
     struct Match: Equatable {
         let termId: Int
-        /// Range in `Character` offsets of the text.
+        /// Range in `Character` offsets of the displayed text, `VocabularyEscape.displayText(text)`.
         let range: Range<Int>
     }
 
     static func matches(in text: String, terms: [VocabularyTerm]) -> [Match] {
-        let characters = Array(text)
+        let (characters, escaped) = VocabularyEscape.parse(text)
         guard !characters.isEmpty else { return [] }
 
         // Longest terms first, so a compound wins over its parts
         let sortedTerms = terms.sorted { $0.term.count > $1.term.count }
 
-        var linked = [Bool](repeating: false, count: characters.count)
-        var linkedTermIds = Set<Int>()
+        let exactText = characters.map { fold($0, tolerant: false) }
+        let tolerantText = characters.map { fold($0, tolerant: true) }
+
+        // Escaped words count as already linked, so no term can use them
+        var linked = escaped
         var result: [Match] = []
 
-        for tolerant in [false, true] {
-            let foldedText = characters.map { fold($0, tolerant: tolerant) }
-
-            for term in sortedTerms where !linkedTermIds.contains(term.id) {
-                for variation in variations(of: term) {
-                    // The tolerant pass only differs for terms containing a hyphen or space
-                    if tolerant && !variation.contains(where: { $0 == "-" || $0.isWhitespace }) {
-                        continue
-                    }
-                    let pattern = variation.map { fold($0, tolerant: tolerant) }
-                    if let range = firstMatch(of: pattern, in: foldedText, characters: characters, linked: linked) {
-                        for index in range { linked[index] = true }
-                        linkedTermIds.insert(term.id)
-                        result.append(Match(termId: term.id, range: range))
-                        break
-                    }
-                }
+        for term in sortedTerms {
+            if let range = firstMatch(of: term, exactText: exactText, tolerantText: tolerantText, characters: characters, linked: linked) {
+                for index in range { linked[index] = true }
+                result.append(Match(termId: term.id, range: range))
             }
         }
 
         return result.sorted { $0.range.lowerBound < $1.range.lowerBound }
     }
 
-    /// The spellings a term can appear with: romanized, Japanese and hiragana.
+    /// The first unlinked whole-word occurrence of a term: exact spellings first, then with hyphens and spaces treated as the same.
+    private static func firstMatch(of term: VocabularyTerm, exactText: [String], tolerantText: [String], characters: [Character], linked: [Bool]) -> Range<Int>? {
+        let termVariations = variations(of: term)
+        for tolerant in [false, true] {
+            for variation in termVariations {
+                // The tolerant comparison only differs for spellings containing a hyphen or space
+                if tolerant && !variation.contains(where: { $0 == "-" || $0.isWhitespace }) {
+                    continue
+                }
+                let pattern = variation.map { fold($0, tolerant: tolerant) }
+                let foldedText = tolerant ? tolerantText : exactText
+                if let range = firstMatch(of: pattern, in: foldedText, characters: characters, linked: linked) {
+                    return range
+                }
+            }
+        }
+        return nil
+    }
+
+    /// The spellings a term can appear with: romanized (including alternative spellings), Japanese and hiragana.
     private static func variations(of term: VocabularyTerm) -> [String] {
-        var variations = [term.term]
+        var variations = term.allSpellings
         if !term.japaneseName.isEmpty && term.japaneseName != term.term {
             variations.append(term.japaneseName)
         }
@@ -204,17 +269,13 @@ struct VocabularyMatcher {
     }
 
     private static func isWholeWord(start: Int, end: Int, in characters: [Character]) -> Bool {
-        if start > 0 && isWordCharacter(characters[start - 1]) {
+        if start > 0 && isVocabularyWordCharacter(characters[start - 1]) {
             return false
         }
-        if end < characters.count && isWordCharacter(characters[end]) {
+        if end < characters.count && isVocabularyWordCharacter(characters[end]) {
             return false
         }
         return true
-    }
-
-    private static func isWordCharacter(_ character: Character) -> Bool {
-        character == "-" || character.isLetter || character.isNumber
     }
 }
 

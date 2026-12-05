@@ -426,7 +426,7 @@
   },
   "86": {
     "shortDescription": "Stød",
-    "definition": "Stød; den grundlæggende stødbevægelse i karate, hvor knytnæven drives fremad (eller i en angivet retning) for at ramme med seiken (forknytnæven, knoerne på pege- og langfingeren). Zuki bruges både som selvstændigt udtryk og som endelse efter retningsangivende eller beskrivende led for at danne navngivne teknikker, såsom oi-zuki (udfaldsstød), gyaku-zuki (omvendt stød), choku-zuki (lige stød) og kagi-zuki (krogstød). Korrekt udførelse af zuki kræver en koordineret helkropsbevægelse: det fraskubbende ben, hofterotationen (koshi no kaiten) og den strækkende arm arbejder sammen for at skabe maksimal kraft i kime-øjeblikket (fokus). Den arm, der ikke støder, trækkes samtidig tilbage til hoften (hikite) for at øge rotationskraften.",
+    "definition": "Stød; den grundlæggende stødbevægelse i karate, hvor knytnæven drives fremad (eller i en angivet retning) for at ramme med seiken (forknytnæven, knoerne på pege- og langfingeren). Zuki bruges både som selvstændigt udtryk og som endelse efter retningsangivende eller beskrivende led for at danne navngivne teknikker, såsom oi-zuki (udfaldsstød), gyaku-zuki (omvendt stød), choku-zuki (lige stød) og kagi-zuki (krogstød). Korrekt udførelse af zuki kræver en koordineret helkropsbevægelse: det fraskubbende ben, hofterotationen (koshi no kaiten) og den strækkende arm arbejder sammen for at skabe maksimal kraft i kime-øjeblikket (fokus). Den arm, der ikke støder, trækkes samtidig tilbage til hoften (hikite) for at øge rotationskraften. Alene udtales ordet tsuki; zuki er den form, der bruges, når det følger efter et andet ord.",
     "componentBreakdown": "突き (zuki/tsuki) - afledt af verbet 突く (tsuku), der betyder 'at støde', 'at prikke' eller 'at stikke'. Skrives med kanji 突 (totsu/tsuki), der betyder 'stød' eller 'stik', kombineret med き (ki) som verbalstammens endelse. Den stemte form づき (dzuki) bruges, når ordet følger efter et andet led som endelse i et sammensat ord."
   },
   "87": {
@@ -707,7 +707,7 @@
   "142": {
     "shortDescription": "Holdning, klarstilling",
     "definition": "Holdning eller klarstilling; beskriver, hvordan kroppen og hænderne holdes klar til handling. Ordet bruges alene i trinnavne (f.eks. 'mune mae kamae', klarstilling foran brystet) og i sammensætninger som koshi-gamae og jūji-gamae, hvor k bliver til g.",
-    "componentBreakdown": "構え (kamae) - 'holdning', 'stilling' eller 'parathed'; af 構える (kamaeru) 'indtage en stilling'."
+    "componentBreakdown": "構え (kamae) - 'holdning', 'stilling' eller 'parathed'; af 構える (kamaeru) 'indtage en stilling'; udtales gamae, når det følger efter et andet ord."
   },
   "143": {
     "shortDescription": "Knæspark",
@@ -748,5 +748,110 @@
     "shortDescription": "Albue",
     "definition": "Albue; det almindelige ord for albue, der bruges i trinnavne til at beskrive håndpositioner i forhold til albuen, som i 'migi hiji mae-zoe' i Jion. Som slagteknik kaldes albuen som regel empi.",
     "componentBreakdown": "肘 (hiji) - 'albue'."
+  },
+  "151": {
+    "shortDescription": "Knytnæve",
+    "definition": "Knytnæve; den knyttede hånd. I trinnavne angiver ordet, hvilken knytnæve der gør hvad, som i 'hidari ken chūdan oi-zuki – migi ken migi koshi' (venstre knytnæve støder, højre knytnæve ved højre hofte) i Kanku Dai, eller 'ryō ken' (begge knytnæver). Det indgår også i sammensætninger som seiken, uraken og ryōken.",
+    "componentBreakdown": "拳 (ken) - 'knytnæve'."
+  },
+  "152": {
+    "shortDescription": "Håndflade",
+    "definition": "Håndflade; bruges i trinnavne om positioner med åben hånd, som i 'ryō shō' (begge håndflader) og 'hidari shō hitai mae' (venstre håndflade foran panden) i Kanku Dai. Ordet indgår også i teishō (håndrod), kaishō (åben hånd), ushō og sashō.",
+    "componentBreakdown": "掌 (shō) - 'håndflade'."
+  },
+  "153": {
+    "shortDescription": "Hofte, talje",
+    "definition": "Hofte eller talje; kroppens centrum, hvorfra karateteknikker får deres kraft gennem hoftens rotation. I trinnavne angiver ordet en håndposition ved hoften, som i 'migi ken migi koshi' (højre knytnæve ved højre hofte), og det indgår i koshi-gamae.",
+    "componentBreakdown": "腰 (koshi) - 'hofte', 'talje' eller 'lænd'."
+  },
+  "154": {
+    "shortDescription": "Opadgående",
+    "definition": "Opadgående; beskriver en teknik, der bevæger sig opad, som i age-uke (opadgående blokering), age-zuki (opadgående stød), age shutō-uke og 'oshi age-uke' (skubbende opadgående blokering) i Empi.",
+    "componentBreakdown": "上げ (age) - 'løfte', af 上げる (ageru) 'at hæve' eller 'at løfte'."
+  },
+  "155": {
+    "shortDescription": "Bag, bagud",
+    "definition": "Bag eller bagud; beskriver en teknik rettet bagud, som i ushiro gedan-barai i Empi, ushiro-empi-uchi (albueslag bagud) og ushiro-geri (bagudspark).",
+    "componentBreakdown": "後ろ (ushiro) - 'bag', 'bagved' eller 'bagud'."
+  },
+  "156": {
+    "shortDescription": "Knæ",
+    "definition": "Knæ; bruges som slagflade i hiza-ate og hiza age-ate (knæspark) og i positioner som 'hiza gamae' (knæet løftet i klarstilling) i Kanku Dai. Ordet indgår også i hiza-kutsu-dachi.",
+    "componentBreakdown": "膝 (hiza) - 'knæ'."
+  },
+  "157": {
+    "shortDescription": "Fod, ben",
+    "definition": "Fod eller ben; bruges i trinnavne og stillinger til at angive, hvilken fod der gør hvad, som i 'migi ashi onshiku' i Empi, og i sammensætninger som ashi-dachi, hidari-ashi, migi-ashi og yori-ashi.",
+    "componentBreakdown": "足 (ashi) - 'fod' eller 'ben'."
+  },
+  "158": {
+    "shortDescription": "Over, ovenpå",
+    "definition": "Over eller ovenpå; bruges i trinnavne til at placere hænderne, som i 'atama ue kōsa-uke' (krydsblokering over hovedet) i Kanku Dai og 'migi kata ue kamae' (klarstilling over højre skulder) i Jion.",
+    "componentBreakdown": "上 (ue) - 'over', 'oven over' eller 'ovenpå'."
+  },
+  "159": {
+    "shortDescription": "Hoved",
+    "definition": "Hoved; bruges som referencepunkt for håndpositioner, som i 'ryō shō atama ue kōsa-uke' (begge håndflader i krydsblokering over hovedet) i Kanku Dai.",
+    "componentBreakdown": "頭 (atama) - 'hoved'."
+  },
+  "160": {
+    "shortDescription": "Faldende",
+    "definition": "Faldende eller som lader falde; beskriver en teknik, der føres i en nedadgående bane, som i otoshi-zuki (faldende stød) i Empi og Kanku Dai og otoshi-uke (faldende blokering) i Jion.",
+    "componentBreakdown": "落とし (otoshi) - 'falde', af 落とす (otosu) 'at tabe' eller 'at lade falde'."
+  },
+  "161": {
+    "shortDescription": "Skubbende",
+    "definition": "Skubbende eller pressende; beskriver en teknik, der skubber angrebet væk, som i 'teishō chūdan oshi age-uke' (skubbende opadgående håndrodsblokering) og 'gedan oshi sage-uke' (skubbende nedadgående blokering) i Empi.",
+    "componentBreakdown": "押し (oshi) - 'skubbe', af 押す (osu) 'at skubbe' eller 'at presse'."
+  },
+  "162": {
+    "shortDescription": "Solar plexus",
+    "definition": "Solar plexus; et vitalt punkt midt på den øvre del af maven og et almindeligt mål for stød. I Jion bruges det som referencepunkt i 'hidari ude suigetsu mae kamae' (venstre arm i klarstilling foran solar plexus).",
+    "componentBreakdown": "水 (sui) - 'vand'; 月 (getsu) - 'måne'. Tilsammen 'månen på vandet', det traditionelle navn for dette vitale punkt."
+  },
+  "163": {
+    "shortDescription": "Fodkant",
+    "definition": "Fodkant ('sværdfod'); fodens yderkant, der bruges i sidespark som yoko-geri-kekomi og yoko-geri-keage. I Bassai Dai bruges den i 'migi sokutō gedan kekomi' (lavt stødende spark med højre fods kant).",
+    "componentBreakdown": "足 (soku) - 'fod'; 刀 (tō) - 'sværd' eller 'klinge'. Tilsammen betyder de 'sværdfod', fodens kant."
+  },
+  "164": {
+    "shortDescription": "Hammernæve",
+    "definition": "Hammernæve; undersiden (lillefingersiden) af den knyttede hånd, der bruges som en hammer. Tetsui er en almindelig skrivemåde for tettsui (som i tettsui-uchi) og bruges i Heian Sandans 'hidari chūdan tetsui uchi-mawashi-uchi'. Kaldes også kentsui.",
+    "componentBreakdown": "鉄 (tetsu) - 'jern'; 槌 (tsui) - 'hammer'. Tilsammen betyder de 'jernhammer'."
+  },
+  "165": {
+    "shortDescription": "Hammernæve (knytnævehammer)",
+    "definition": "Hammernæve; et andet navn for tettsui, undersiden af den knyttede hånd, der bruges som en hammer. Det bruges i Kanku Dais 'hidari kentsui yoko uchi' og i Bassai Dais 'ryō-kentsui chūdan hasami-uchi' (saksslag med begge hammernæver).",
+    "componentBreakdown": "拳 (ken) - 'knytnæve'; 槌 (tsui) - 'hammer'. Tilsammen betyder de 'knytnævehammer'."
+  },
+  "166": {
+    "shortDescription": "Begge arme",
+    "definition": "Begge arme; bruges om positioner, hvor begge arme arbejder sammen, som i 'ryōwan gamae' (begge arme i klarstilling) i Jion, der udføres langsomt i heisoku-dachi.",
+    "componentBreakdown": "両 (ryō) - 'begge'; 腕 (wan) - 'arm'. Tilsammen betyder de 'begge arme'."
+  },
+  "167": {
+    "shortDescription": "Arm, underarm",
+    "definition": "Arm eller underarm; det almindelige ord for armen, der bruges i trinnavne til at angive, hvilken arm der gør hvad, som i 'ryō ude mawashi-uke' (cirkulær blokering med begge arme) i Kanku Dai og 'hidari ude suigetsu mae kamae' (venstre arm i klarstilling foran solar plexus) i Jion. I sammensætninger læses det samme tegn wan, som i haiwan, zenwan og ryōwan.",
+    "componentBreakdown": "腕 (ude) - 'arm' eller 'underarm'; læses wan i sammensætninger som 背腕 (haiwan) og 両腕 (ryōwan)."
+  },
+  "168": {
+    "shortDescription": "Stilling",
+    "definition": "Stilling; måden at stå på og sidste del af alle stillingsnavne, som i zenkutsu-dachi, kiba-dachi, kōkutsu-dachi og heisoku-dachi. Alene udtales ordet tachi; sidst i en sammensætning bliver t til d (rendaku), og derfor ender stillingsnavnene på -dachi. Begge stavemåder er det samme japanske ord.",
+    "componentBreakdown": "立ち (tachi/dachi) - 'stå' eller 'stilling', af 立つ (tatsu) 'at stå'; udtales dachi sidst i sammensætninger."
+  },
+  "169": {
+    "shortDescription": "Lukket",
+    "definition": "Lukket; bruges i heisoku-dachi, stillingen med fødderne samlet, som er udgangsstillingen (yōi) i Tekki-kataerne.",
+    "componentBreakdown": "閉 (hei) - 'lukke' eller 'lukket'."
+  },
+  "170": {
+    "shortDescription": "Fod (læsning i sammensætninger)",
+    "definition": "Fod; læsningen af tegnet 足 i sammensatte ord, som i heisoku-dachi (stilling med samlede fødder) og sokutō (fodkant). Alene læses det samme tegn ashi.",
+    "componentBreakdown": "足 (soku) - 'fod'; den sino-japanske læsning af 足, der alene læses ashi."
+  },
+  "171": {
+    "shortDescription": "Spark",
+    "definition": "Spark; det generelle ord for en sparketeknik og sidste del af sparknavne som mae-geri (fremadspark), yoko-geri (sidespark), mikazuki-geri (halvmånespark) og nidan-tobi-geri (dobbelt flyvespark). Alene udtales ordet keri; geri er den form, der bruges, når det følger efter et andet ord. Begge stavemåder er det samme japanske ord. Bemærk: geri bør ikke bruges som et selvstændigt ord. På almindeligt japansk betyder geri (下痢) diarré, så et spark alene hedder keri.",
+    "componentBreakdown": "蹴り (keri/geri) - 'spark', af 蹴る (keru) 'at sparke'; udtales geri, når det følger efter et andet ord."
   }
 }

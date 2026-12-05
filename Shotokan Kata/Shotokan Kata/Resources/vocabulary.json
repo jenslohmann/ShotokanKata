@@ -248,7 +248,11 @@
       "shortDescription": "Closed-foot stance with feet together",
       "definition": "Closed-foot stance where both feet are placed together side by side, toes pointing forward. This stance is used in transitional movements and certain kata positions. It requires good balance and is often used before or after kicks.",
       "category": "stances",
-      "componentBreakdown": "閉 (hei) - 'close' or 'shut'; 足 (soku/ashi) - 'foot'; 立 (dachi/tachi) - 'stand' or 'stance'. Together they describe a stance with closed or together feet."
+      "componentBreakdown": "閉 (hei) - 'close' or 'shut'; 足 (soku/ashi) - 'foot'; 立 (dachi/tachi) - 'stand' or 'stance'. Together they describe a stance with closed or together feet.",
+      "components": [
+        "Hei",
+        "Soku"
+      ]
     },
     {
       "id": 25,
@@ -398,7 +402,11 @@
       "shortDescription": "Snapping kick motion",
       "definition": "Snapping kick motion where the leg is quickly extended and immediately retracted. This creates a fast, whip-like motion that emphasizes speed over penetration. Keage kicks are used for quick strikes and to maintain distance from opponents.",
       "category": "kicks",
-      "componentBreakdown": "蹴 (ke) - 'kick'; 上 (age) - 'up' or 'raise'. Together they describe a kicking motion that snaps upward with quick retraction."
+      "componentBreakdown": "蹴 (ke) - 'kick'; 上 (age) - 'up' or 'raise'. Together they describe a kicking motion that snaps upward with quick retraction.",
+      "components": [
+        "Keri",
+        "Age"
+      ]
     },
     {
       "id": 38,
@@ -598,7 +606,10 @@
       "shortDescription": "Back-fist striking surface",
       "definition": "Back-fist; the striking surface formed by the back of the knuckles when the fist is clenched. This weapon is used for quick, snapping strikes that emphasize speed over power. The uraken can target the face, temples, ribs, or other vulnerable areas and is effective in close-range combat.",
       "category": "techniques",
-      "componentBreakdown": "裏 (ura) - 'back', 'reverse side', or 'rear'; 拳 (ken) - 'fist'. Together they describe the back or reverse side of the fist used as a striking weapon."
+      "componentBreakdown": "裏 (ura) - 'back', 'reverse side', or 'rear'; 拳 (ken) - 'fist'. Together they describe the back or reverse side of the fist used as a striking weapon.",
+      "components": [
+        "Ken"
+      ]
     },
     {
       "id": 58,
@@ -608,7 +619,10 @@
       "shortDescription": "Proper fist or fore-fist",
       "definition": "Proper fist; the standard closed-hand weapon used for most punching techniques in karate. The seiken is formed by making a tight fist with the first two knuckles (of the index and middle fingers) as the primary striking surface. This is the most fundamental weapon in karate punching.",
       "category": "techniques",
-      "componentBreakdown": "正 (sei) - 'correct', 'proper', or 'true'; 拳 (ken) - 'fist'. Together they describe the correct or proper way to form a fist for striking in karate."
+      "componentBreakdown": "正 (sei) - 'correct', 'proper', or 'true'; 拳 (ken) - 'fist'. Together they describe the correct or proper way to form a fist for striking in karate.",
+      "components": [
+        "Ken"
+      ]
     },
     {
       "id": 59,
@@ -768,7 +782,10 @@
       "shortDescription": "Right palm",
       "definition": "Right palm; refers to the right open hand or palm used in various karate techniques. The palm can be used for striking (shōtei-uchi), blocking, pushing, or grasping. Open-hand techniques using the palm are considered more advanced than closed fist techniques and require precise control and targeting. The palm strike delivers force through the heel of the hand while keeping the fingers extended and slightly curved back for safety.",
       "category": "techniques",
-      "componentBreakdown": "右 (u) - 'right' (direction/side); 掌 (shō) - 'palm' or 'sole of hand'. Together they specify the right palm, distinguishing it from the left palm (sa-shō) in techniques that specify hand usage."
+      "componentBreakdown": "右 (u) - 'right' (direction/side); 掌 (shō) - 'palm' or 'sole of hand'. Together they specify the right palm, distinguishing it from the left palm (sa-shō) in techniques that specify hand usage.",
+      "components": [
+        "Shō"
+      ]
     },
     {
       "id": 75,
@@ -778,7 +795,10 @@
       "shortDescription": "Left palm",
       "definition": "Left palm; refers to the left open hand or palm used in various karate techniques. The palm can be used for striking (shōtei-uchi), blocking, pushing, or grasping. Open-hand techniques using the palm are considered more advanced than closed fist techniques and require precise control and targeting. The palm strike delivers force through the heel of the hand while keeping the fingers extended and slightly curved back for safety.",
       "category": "techniques",
-      "componentBreakdown": "左 (sa) - 'left' (direction/side); 掌 (shō) - 'palm' or 'sole of hand'. Together they specify the left palm, distinguishing it from the right palm (u-shō) in techniques that specify hand usage."
+      "componentBreakdown": "左 (sa) - 'left' (direction/side); 掌 (shō) - 'palm' or 'sole of hand'. Together they specify the left palm, distinguishing it from the right palm (u-shō) in techniques that specify hand usage.",
+      "components": [
+        "Shō"
+      ]
     },
     {
       "id": 76,
@@ -878,7 +898,10 @@
       "shortDescription": "Open hand",
       "definition": "Open hand; a descriptor indicating that the hand is held open with fingers extended and together, rather than clenched into a fist. Kaishō techniques use the flat of the hand, the knife-hand edge (shutō), fingertips (nukite), or palm heel (teishō) as the striking or blocking surface. The term is used as a qualifier before a technique name to specify that open hands are employed, for example in 'kaishō jōdan jūji-uke' (open-hand upper X-block) as seen in Heian Godan. Performing techniques in kaishō requires precise hand discipline and adds a layer of complexity compared to closed-fist (heiken/seiken) versions.",
       "category": "general",
-      "componentBreakdown": "開 (kai) - 'open' or 'to open'; 手 (shō/te) - 'hand'. Together they literally mean 'open hand', contrasting with the closed fist used in most punching and blocking techniques."
+      "componentBreakdown": "開 (kai) - 'open' or 'to open'; 手 (shō/te) - 'hand'. Together they literally mean 'open hand', contrasting with the closed fist used in most punching and blocking techniques.",
+      "components": [
+        "Shō"
+      ]
     },
     {
       "id": 86,
@@ -886,9 +909,12 @@
       "japaneseName": "突き",
       "hiraganaName": "づき",
       "shortDescription": "Punch or thrust",
-      "definition": "Punch or thrust; the fundamental striking action in karate where the fist is driven forward (or in a specified direction) to deliver impact with the seiken (fore-fist, the knuckles of the index and middle fingers). Zuki is used both as a standalone term and as a suffix attached to directional or descriptive qualifiers to form named techniques, such as oi-zuki (lunge punch), gyaku-zuki (reverse punch), choku-zuki (straight punch), and kagi-zuki (hook punch). The correct execution of zuki requires a coordinated whole-body action: the driving leg, hip rotation (koshi no kaiten), and the extending arm all work together to generate maximum power at the moment of kime (focus). The non-punching arm simultaneously pulls back to the hip (hikite) to increase the rotational force.",
+      "definition": "Punch or thrust; the fundamental striking action in karate where the fist is driven forward (or in a specified direction) to deliver impact with the seiken (fore-fist, the knuckles of the index and middle fingers). Zuki is used both as a standalone term and as a suffix attached to directional or descriptive qualifiers to form named techniques, such as oi-zuki (lunge punch), gyaku-zuki (reverse punch), choku-zuki (straight punch), and kagi-zuki (hook punch). The correct execution of zuki requires a coordinated whole-body action: the driving leg, hip rotation (koshi no kaiten), and the extending arm all work together to generate maximum power at the moment of kime (focus). The non-punching arm simultaneously pulls back to the hip (hikite) to increase the rotational force. On its own the word is pronounced tsuki; zuki is the form used when it follows another word.",
       "category": "punches",
-      "componentBreakdown": "突き (zuki/tsuki) - derived from the verb 突く (tsuku) meaning 'to thrust', 'to poke', or 'to stab'. Written with the kanji 突 (totsu/tsuki) meaning 'thrust' or 'stab', combined with き (ki) as the verb stem ending. The voiced form づき (dzuki) is used when the word follows another element as a compound suffix."
+      "componentBreakdown": "突き (zuki/tsuki) - derived from the verb 突く (tsuku) meaning 'to thrust', 'to poke', or 'to stab'. Written with the kanji 突 (totsu/tsuki) meaning 'thrust' or 'stab', combined with き (ki) as the verb stem ending. The voiced form づき (dzuki) is used when the word follows another element as a compound suffix.",
+      "alternativeSpellings": [
+        "Tsuki"
+      ]
     },
     {
       "id": 87,
@@ -1058,7 +1084,10 @@
       "shortDescription": "Forearm",
       "definition": "Forearm; the section of the arm between the elbow and the wrist. In karate terminology, zenwan is commonly used in compound technique names to specify that it is the forearm — rather than the fist or hand — that performs the action. For example, hidari-zenwan-mune-mae-kamae describes the left forearm held horizontally in front of the chest, and zenwan-uke refers to a forearm block. Awareness of forearm positioning is essential for correct execution of blocks, guard positions, and supporting arm placements throughout kata.",
       "category": "techniques",
-      "componentBreakdown": "前 (zen) - 'front' or 'forward'; 腕 (wan) - 'arm'. Together they describe the front part of the arm, i.e. the forearm between elbow and wrist."
+      "componentBreakdown": "前 (zen) - 'front' or 'forward'; 腕 (wan) - 'arm'. Together they describe the front part of the arm, i.e. the forearm between elbow and wrist.",
+      "components": [
+        "Ude"
+      ]
     },
     {
       "id": 104,
@@ -1108,7 +1137,11 @@
       "shortDescription": "Both fists",
       "definition": "Both fists; a prefix indicating that the technique or position involves both hands simultaneously held as fists. Ryōken is most commonly encountered in the compound ryōken-koshi-gamae (both fists at hip ready position), which appears in Tekki Shodan as a preparatory position before the kagi-zuki and the final double punch. In ryōken-migi-koshi-gamae, both fists are brought to the right hip with the left fist on top — back of fist facing forward — and the right fist below with back of fist facing downwards. The symmetric position ryōken-hidari-koshi-gamae places both fists at the left hip with reversed roles. The loaded bilateral position coils both arms for the subsequent powerful simultaneous attack.",
       "category": "techniques",
-      "componentBreakdown": "両 (ryō) - 'both' or 'two'; 拳 (ken) - 'fist'. Together they mean 'both fists'. Compare with ryō-shō (両掌) meaning 'both palms/hands open', and ryō-te (両手) meaning 'both hands' in a general sense."
+      "componentBreakdown": "両 (ryō) - 'both' or 'two'; 拳 (ken) - 'fist'. Together they mean 'both fists'. Compare with ryō-shō (両掌) meaning 'both palms/hands open', and ryō-te (両手) meaning 'both hands' in a general sense.",
+      "components": [
+        "Ryō",
+        "Ken"
+      ]
     },
     {
       "id": 109,
@@ -1198,7 +1231,11 @@
       "shortDescription": "Rising punch to the rear",
       "definition": "Rising punch to the rear; a punch that rises over the shoulder toward an opponent behind. In Heian Sandan (moves 19 and 20) it is performed at upper level (jōdan) in kiba-dachi: in move 19 the right fist swings in a large arc to above the left shoulder, and in move 20 the left fist punches up over the right shoulder at the same time as a rear elbow strike. Compare uhō-tsuki-age (rising punch toward the right side).",
       "category": "punches",
-      "componentBreakdown": "後方 (kōhō) - 'rear' or 'backward direction'; 突き上げ (tsukiage) - 'rising punch' or 'thrust upward', from 突き (tsuki) 'punch' and 上げ (age) 'raise'. Together they mean 'rising punch to the rear'."
+      "componentBreakdown": "後方 (kōhō) - 'rear' or 'backward direction'; 突き上げ (tsukiage) - 'rising punch' or 'thrust upward', from 突き (tsuki) 'punch' and 上げ (age) 'raise'. Together they mean 'rising punch to the rear'.",
+      "components": [
+        "Tsuki",
+        "Age"
+      ]
     },
     {
       "id": 121,
@@ -1238,7 +1275,10 @@
       "shortDescription": "Back of the forearm",
       "definition": "Back of the forearm; the outer (back) side of the forearm used as a blocking surface. It is used in haiwan-uke (back-arm block), kaishu haiwan-uke in Heian Yondan, and in Tekki Shodan's haiwan jōdan nagashi-uke, where the back of the forearm deflects an upper-level attack.",
       "category": "general",
-      "componentBreakdown": "背 (hai) - 'back'; 腕 (wan) - 'arm' or 'forearm'. Together they mean 'back of the arm'."
+      "componentBreakdown": "背 (hai) - 'back'; 腕 (wan) - 'arm' or 'forearm'. Together they mean 'back of the arm'.",
+      "components": [
+        "Ude"
+      ]
     },
     {
       "id": 125,
@@ -1338,7 +1378,10 @@
       "shortDescription": "Palm heel",
       "definition": "Palm heel; the base of the palm, just above the wrist, used as a hard striking and blocking surface with the fingers bent back. It is used in teishō-uke, teishō awase-uke and teishō yoko-uke in Empi and Jion.",
       "category": "general",
-      "componentBreakdown": "底 (tei) - 'bottom' or 'base'; 掌 (shō) - 'palm'. Together they mean 'base of the palm'."
+      "componentBreakdown": "底 (tei) - 'bottom' or 'base'; 掌 (shō) - 'palm'. Together they mean 'base of the palm'.",
+      "components": [
+        "Shō"
+      ]
     },
     {
       "id": 135,
@@ -1418,7 +1461,10 @@
       "shortDescription": "Posture, ready position",
       "definition": "Posture or ready position; describes how the body and hands are held, ready to act. It is used on its own in step names (for example 'mune mae kamae', ready position in front of the chest) and in compounds such as koshi-gamae and jūji-gamae, where the k becomes g (rendaku).",
       "category": "general",
-      "componentBreakdown": "構え (kamae) - 'posture', 'stance' or 'readiness'; from 構える (kamaeru) 'to take a stance'."
+      "componentBreakdown": "構え (kamae) - 'posture', 'stance' or 'readiness'; from 構える (kamaeru) 'to take a stance'; pronounced gamae when it follows another word.",
+      "alternativeSpellings": [
+        "Gamae"
+      ]
     },
     {
       "id": 143,
@@ -1499,6 +1545,232 @@
       "definition": "Elbow; the everyday word for elbow, used in step names to describe hand positions relative to the elbow, as in 'migi hiji mae-zoe' in Jion. As a striking technique the elbow is usually called empi.",
       "category": "general",
       "componentBreakdown": "肘 (hiji) - 'elbow'."
+    },
+    {
+      "id": 151,
+      "term": "Ken",
+      "japaneseName": "拳",
+      "hiraganaName": "けん",
+      "shortDescription": "Fist",
+      "definition": "Fist; the closed hand. In step names it says which fist does what, as in 'hidari ken chūdan oi-zuki – migi ken migi koshi' (left fist punches, right fist at the right hip) in Kanku Dai, or 'ryō ken' (both fists). It is also part of compounds such as seiken, uraken and ryōken.",
+      "category": "general",
+      "componentBreakdown": "拳 (ken) - 'fist'."
+    },
+    {
+      "id": 152,
+      "term": "Shō",
+      "japaneseName": "掌",
+      "hiraganaName": "しょう",
+      "shortDescription": "Palm",
+      "definition": "Palm of the hand; used in step names for open-hand positions, as in 'ryō shō' (both palms) and 'hidari shō hitai mae' (left palm in front of the forehead) in Kanku Dai. It is also part of teishō (palm heel), kaishō (open hand), ushō and sashō.",
+      "category": "general",
+      "componentBreakdown": "掌 (shō) - 'palm of the hand'."
+    },
+    {
+      "id": 153,
+      "term": "Koshi",
+      "japaneseName": "腰",
+      "hiraganaName": "こし",
+      "shortDescription": "Hip, waist",
+      "definition": "Hip or waist; the centre of the body from which karate techniques get their power through hip rotation. In step names it marks a hand position at the hip, as in 'migi ken migi koshi' (right fist at the right hip), and it is part of koshi-gamae.",
+      "category": "general",
+      "componentBreakdown": "腰 (koshi) - 'hip', 'waist' or 'lower back'."
+    },
+    {
+      "id": 154,
+      "term": "Age",
+      "japaneseName": "上げ",
+      "hiraganaName": "あげ",
+      "shortDescription": "Rising, upward",
+      "definition": "Rising or upward; describes a technique that moves upward, as in age-uke (rising block), age-zuki (rising punch), age shutō-uke and 'oshi age-uke' (pushing rising block) in Empi.",
+      "category": "general",
+      "componentBreakdown": "上げ (age) - 'raising', from 上げる (ageru) 'to raise' or 'to lift'."
+    },
+    {
+      "id": 155,
+      "term": "Ushiro",
+      "japaneseName": "後ろ",
+      "hiraganaName": "うしろ",
+      "shortDescription": "Back, behind",
+      "definition": "Back or behind; describes a technique directed to the rear, as in ushiro gedan-barai in Empi, ushiro-empi-uchi (rear elbow strike) and ushiro-geri (back kick).",
+      "category": "general",
+      "componentBreakdown": "後ろ (ushiro) - 'back', 'behind' or 'rear'."
+    },
+    {
+      "id": 156,
+      "term": "Hiza",
+      "japaneseName": "膝",
+      "hiraganaName": "ひざ",
+      "shortDescription": "Knee",
+      "definition": "Knee; used as a striking surface in hiza-ate and hiza age-ate (knee strikes), and in positions such as 'hiza gamae' (knee raised in ready position) in Kanku Dai. It is also part of hiza-kutsu-dachi.",
+      "category": "general",
+      "componentBreakdown": "膝 (hiza) - 'knee'."
+    },
+    {
+      "id": 157,
+      "term": "Ashi",
+      "japaneseName": "足",
+      "hiraganaName": "あし",
+      "shortDescription": "Foot, leg",
+      "definition": "Foot or leg; used in step names and stances to say which foot does what, as in 'migi ashi onshiku' in Empi, and in compounds such as ashi-dachi, hidari-ashi, migi-ashi and yori-ashi.",
+      "category": "general",
+      "componentBreakdown": "足 (ashi) - 'foot' or 'leg'."
+    },
+    {
+      "id": 158,
+      "term": "Ue",
+      "japaneseName": "上",
+      "hiraganaName": "うえ",
+      "shortDescription": "Above, on top",
+      "definition": "Above or on top; used in step names to place the hands, as in 'atama ue kōsa-uke' (cross block above the head) in Kanku Dai and 'migi kata ue kamae' (ready position above the right shoulder) in Jion.",
+      "category": "general",
+      "componentBreakdown": "上 (ue) - 'above', 'over' or 'on top'."
+    },
+    {
+      "id": 159,
+      "term": "Atama",
+      "japaneseName": "頭",
+      "hiraganaName": "あたま",
+      "shortDescription": "Head",
+      "definition": "Head; used as a reference point for hand positions, as in 'ryō shō atama ue kōsa-uke' (both palms in a cross block above the head) in Kanku Dai.",
+      "category": "general",
+      "componentBreakdown": "頭 (atama) - 'head'."
+    },
+    {
+      "id": 160,
+      "term": "Otoshi",
+      "japaneseName": "落とし",
+      "hiraganaName": "おとし",
+      "shortDescription": "Dropping",
+      "definition": "Dropping or letting fall; describes a technique delivered on a downward path, as in otoshi-zuki (dropping punch) in Empi and Kanku Dai, and otoshi-uke (dropping block) in Jion.",
+      "category": "general",
+      "componentBreakdown": "落とし (otoshi) - 'dropping', from 落とす (otosu) 'to drop' or 'to let fall'."
+    },
+    {
+      "id": 161,
+      "term": "Oshi",
+      "japaneseName": "押し",
+      "hiraganaName": "おし",
+      "shortDescription": "Pushing",
+      "definition": "Pushing or pressing; describes a technique that pushes the attack away, as in 'teishō chūdan oshi age-uke' (pushing rising palm-heel block) and 'gedan oshi sage-uke' (pushing downward block) in Empi.",
+      "category": "general",
+      "componentBreakdown": "押し (oshi) - 'pushing', from 押す (osu) 'to push' or 'to press'."
+    },
+    {
+      "id": 162,
+      "term": "Suigetsu",
+      "japaneseName": "水月",
+      "hiraganaName": "すいげつ",
+      "shortDescription": "Solar plexus",
+      "definition": "Solar plexus; a vital point at the centre of the upper abdomen and a common target for punches. In Jion it is used as a reference point in 'hidari ude suigetsu mae kamae' (left arm ready in front of the solar plexus).",
+      "category": "general",
+      "componentBreakdown": "水 (sui) - 'water'; 月 (getsu) - 'moon'. Together 'moon on the water', the traditional name of this vital point."
+    },
+    {
+      "id": 163,
+      "term": "Sokutō",
+      "japaneseName": "足刀",
+      "hiraganaName": "そくとう",
+      "shortDescription": "Edge of the foot",
+      "definition": "Edge of the foot ('foot sword'); the outer edge of the foot used in side kicks such as yoko-geri-kekomi and yoko-geri-keage. In Bassai Dai it is used in 'migi sokutō gedan kekomi' (low thrusting kick with the edge of the right foot).",
+      "category": "general",
+      "componentBreakdown": "足 (soku) - 'foot'; 刀 (tō) - 'sword' or 'blade'. Together they mean 'foot sword', the edge of the foot.",
+      "components": [
+        "Soku"
+      ]
+    },
+    {
+      "id": 164,
+      "term": "Tetsui",
+      "japaneseName": "鉄槌",
+      "hiraganaName": "てっつい",
+      "shortDescription": "Hammer fist",
+      "definition": "Hammer fist; the bottom (little-finger side) of the closed fist used like a hammer. Tetsui is a common romanization of tettsui (as in tettsui-uchi) and is used in Heian Sandan's 'hidari chūdan tetsui uchi-mawashi-uchi'. Also called kentsui.",
+      "category": "general",
+      "componentBreakdown": "鉄 (tetsu) - 'iron'; 槌 (tsui) - 'hammer'. Together they mean 'iron hammer'."
+    },
+    {
+      "id": 165,
+      "term": "Kentsui",
+      "japaneseName": "拳槌",
+      "hiraganaName": "けんつい",
+      "shortDescription": "Hammer fist (fist hammer)",
+      "definition": "Hammer fist; another name for tettsui, the bottom of the closed fist used like a hammer. It is used in Kanku Dai's 'hidari kentsui yoko uchi' and in Bassai Dai's 'ryō-kentsui chūdan hasami-uchi' (scissor strike with both hammer fists).",
+      "category": "general",
+      "componentBreakdown": "拳 (ken) - 'fist'; 槌 (tsui) - 'hammer'. Together they mean 'fist hammer'.",
+      "components": [
+        "Ken"
+      ]
+    },
+    {
+      "id": 166,
+      "term": "Ryōwan",
+      "japaneseName": "両腕",
+      "hiraganaName": "りょうわん",
+      "shortDescription": "Both arms",
+      "definition": "Both arms; used for positions where both arms act together, as in 'ryōwan gamae' (both arms in ready position) in Jion, performed slowly in heisoku-dachi.",
+      "category": "general",
+      "componentBreakdown": "両 (ryō) - 'both'; 腕 (wan) - 'arm'. Together they mean 'both arms'.",
+      "components": [
+        "Ryō",
+        "Ude"
+      ]
+    },
+    {
+      "id": 167,
+      "term": "Ude",
+      "japaneseName": "腕",
+      "hiraganaName": "うで",
+      "shortDescription": "Arm, forearm",
+      "definition": "Arm or forearm; the everyday word for the arm, used in step names to say which arm does what, as in 'ryō ude mawashi-uke' (circular block with both arms) in Kanku Dai and 'hidari ude suigetsu mae kamae' (left arm ready in front of the solar plexus) in Jion. In compounds the same kanji is read wan, as in haiwan, zenwan and ryōwan.",
+      "category": "general",
+      "componentBreakdown": "腕 (ude) - 'arm' or 'forearm'; read wan in compounds such as 背腕 (haiwan) and 両腕 (ryōwan)."
+    },
+    {
+      "id": 168,
+      "term": "Dachi",
+      "japaneseName": "立ち",
+      "hiraganaName": "たち",
+      "shortDescription": "Stance",
+      "definition": "Stance; the way of standing, and the last part of every stance name, as in zenkutsu-dachi, kiba-dachi, kōkutsu-dachi and heisoku-dachi. On its own the word is pronounced tachi; at the end of a compound the t becomes d (rendaku), which is why the stance names end in -dachi. Both spellings are the same Japanese word.",
+      "category": "stances",
+      "componentBreakdown": "立ち (tachi/dachi) - 'standing' or 'stance', from 立つ (tatsu) 'to stand'; pronounced dachi at the end of compounds.",
+      "alternativeSpellings": [
+        "Tachi"
+      ]
+    },
+    {
+      "id": 169,
+      "term": "Hei",
+      "japaneseName": "閉",
+      "hiraganaName": "へい",
+      "shortDescription": "Closed, shut",
+      "definition": "Closed or shut; used in heisoku-dachi, the stance with the feet closed together, which is the starting position (yōi) of the Tekki kata.",
+      "category": "general",
+      "componentBreakdown": "閉 (hei) - 'close' or 'shut'."
+    },
+    {
+      "id": 170,
+      "term": "Soku",
+      "japaneseName": "足",
+      "hiraganaName": "そく",
+      "shortDescription": "Foot (reading in compounds)",
+      "definition": "Foot; the reading of the kanji 足 in compound words, as in heisoku-dachi (stance with the feet closed) and sokutō (edge of the foot). On its own the same kanji is read ashi.",
+      "category": "general",
+      "componentBreakdown": "足 (soku) - 'foot'; the Sino-Japanese reading of 足, which is read ashi on its own."
+    },
+    {
+      "id": 171,
+      "term": "Geri",
+      "japaneseName": "蹴り",
+      "hiraganaName": "けり",
+      "shortDescription": "Kick",
+      "definition": "Kick; the general word for a kicking technique and the last part of kick names such as mae-geri (front kick), yoko-geri (side kick), mikazuki-geri (crescent kick) and nidan-tobi-geri (double flying kick). On its own the word is pronounced keri; geri is the form used when it follows another word. Both spellings are the same Japanese word. Note: geri should not be used as a word on its own. In everyday Japanese geri (下痢) means diarrhoea, so a kick on its own is called keri.",
+      "category": "kicks",
+      "componentBreakdown": "蹴り (keri/geri) - 'kick', from 蹴る (keru) 'to kick'; pronounced geri when it follows another word.",
+      "alternativeSpellings": [
+        "Keri"
+      ]
     }
   ]
 }

@@ -156,6 +156,8 @@
 "vocabulary.detail.definition" = "Definition";
 "vocabulary.detail.breakdown" = "Japansk komponentopdeling";
 "vocabulary.detail.category" = "Kategori";
+"vocabulary.detail.used_in" = "Bruges i";
+"vocabulary.detail.also_spelled" = "Også: %@";
 "vocabulary.term_count" = "%d termer";
 
 /* Vocabulary Categories */

@@ -20,6 +20,13 @@ struct VocabularyHeaderView: View {
                         .fontWeight(.bold)
                         .foregroundColor(.primary)
 
+                    // Other spellings of the same word, e.g. "Also: Tachi" for Dachi
+                    if let alternatives = term.alternativeSpellings, !alternatives.isEmpty {
+                        Text(String(format: NSLocalizedString("vocabulary.detail.also_spelled", comment: "Also: <other spellings>"), alternatives.joined(separator: ", ")))
+                            .font(.subheadline)
+                            .foregroundColor(.secondary)
+                    }
+
                     HStack {
                         Text(term.japaneseName)
                             .font(.title3)
@@ -50,7 +57,7 @@ struct VocabularyHeaderView: View {
 
             // Short description
             HStack {
-                Text(term.shortDescription)
+                Text(VocabularyEscape.displayText(term.shortDescription))
                     .font(.subheadline)
                     .foregroundColor(.secondary)
                     .multilineTextAlignment(.leading)

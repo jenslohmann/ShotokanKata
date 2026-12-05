@@ -21,9 +21,21 @@ struct VocabularyTerm: Identifiable, Codable, Hashable {
     var definition: String
     let category: String
     var componentBreakdown: String?
+    /// Other romanized spellings of the same word, e.g. "Tachi" for "Dachi" (the same 立ち,
+    /// pronounced dachi in compounds). They link and search like the term itself. Optional in the data.
+    var alternativeSpellings: [String]? = nil
+    /// Other vocabulary terms this term is built from, for compounds written as one word, e.g.
+    /// ["Keri", "Age"] for "Keage". Given by term or alternative spelling. Hyphenated compounds
+    /// ("Age-uke") are found automatically and do not need this. Optional in the data.
+    var components: [String]? = nil
 
     var categoryType: VocabularyCategory {
         VocabularyCategory(category: category)
+    }
+
+    /// The term followed by its alternative spellings.
+    var allSpellings: [String] {
+        [term] + (alternativeSpellings ?? [])
     }
 }
 
