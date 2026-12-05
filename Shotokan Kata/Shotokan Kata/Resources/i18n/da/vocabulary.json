@@ -311,7 +311,7 @@
   },
   "63": {
     "shortDescription": "Krogende blokeringsteknik",
-    "definition": "Krogende blokering, hvor den blokerende arm bevæger sig i en krogende eller trækkende bevægelse for at fange og kontrollere et indkommende angreb. Denne teknik kombinerer blokering med elementer fra grappling og bruger armen til at hage sig fast om det angribende lem og trække det til side, samtidig med at angrebet afledes. Den er effektiv til forsvar på kort afstand og kan lægge op til kontraangreb eller kast.",
+    "definition": "Krogende blokering, hvor den blokerende arm bevæger sig i en krogende eller trækkende bevægelse for at fange og kontrollere et indkommende angreb. Denne teknik kombinerer blokering med elementer fra grappling og bruger armen til at hage sig fast om det angribende våben og trække det til side, samtidig med at angrebet afledes. Den er effektiv til forsvar på kort afstand og kan lægge op til kontraangreb eller kast.",
     "componentBreakdown": "掛け (kake) - 'krog', 'hænge' eller 'fange'; 受け (uke) - 'modtage' eller 'blokere'. Tilsammen beskriver de en blokeringsteknik, der hager sig fast i eller fanger det indkommende angreb i stedet for blot at aflede det."
   },
   "64": {
@@ -437,12 +437,12 @@
   "88": {
     "shortDescription": "Venstre fod / venstre ben forrest",
     "definition": "Venstre fod eller venstre ben; et retningsangivende forled i navne på stillinger og beskrivelser af teknikker, der angiver, at venstre fod er forrest, eller at venstre ben har en bestemt rolle i bevægelsen. Sat foran et stillingsnavn — såsom hidari-ashi zenkutsu (fremadstilling med venstre fod forrest) eller hidari-ashi mae kōsa-dachi — angiver det, hvilken fod der fører i stillingen. Det bruges også i bevægelsesanvisninger til at angive, at der trædes eller drejes på venstre fod. Modstykket er migi-ashi (højre fod/ben). Disse forled er afgørende for præcis kommunikation om fodarbejdet i kata-sekvenser.",
-    "componentBreakdown": "左 (hidari) - 'venstre'; 足 (ashi) - 'fod' eller 'ben'. Tilsammen betyder de 'venstre fod' eller 'venstre ben' og angiver venstre side som det førende eller aktive lem i en stilling eller bevægelse."
+    "componentBreakdown": "左 (hidari) - 'venstre'; 足 (ashi) - 'fod' eller 'ben'. Tilsammen betyder de 'venstre fod' eller 'venstre ben' og angiver venstre side som det førende eller aktive ben i en stilling eller bevægelse."
   },
   "89": {
     "shortDescription": "Højre fod / højre ben forrest",
     "definition": "Højre fod eller højre ben; et retningsangivende forled i navne på stillinger og beskrivelser af teknikker, der angiver, at højre fod er forrest, eller at højre ben har en bestemt rolle i bevægelsen. Sat foran et stillingsnavn — såsom migi-ashi zenkutsu (fremadstilling med højre fod forrest) eller migi-ashi mae kōsa-dachi — angiver det, hvilken fod der fører i stillingen. Det bruges også i bevægelsesanvisninger til at angive, at der trædes eller drejes på højre fod. Modstykket er hidari-ashi (venstre fod/ben). Disse forled er afgørende for præcis kommunikation om fodarbejdet i kata-sekvenser.",
-    "componentBreakdown": "右 (migi) - 'højre'; 足 (ashi) - 'fod' eller 'ben'. Tilsammen betyder de 'højre fod' eller 'højre ben' og angiver højre side som det førende eller aktive lem i en stilling eller bevægelse."
+    "componentBreakdown": "右 (migi) - 'højre'; 足 (ashi) - 'fod' eller 'ben'. Tilsammen betyder de 'højre fod' eller 'højre ben' og angiver højre side som det førende eller aktive ben i en stilling eller bevægelse."
   },
   "90": {
     "shortDescription": "Fremadbøjning, fremadlæning",
@@ -486,8 +486,8 @@
   },
   "98": {
     "shortDescription": "Gribende blokering, fangende blokering",
-    "definition": "Gribende blokering; en forsvarsteknik, der samtidig blokerer og griber modstanderens angribende lem og dermed forvandler en ren forsvarshandling til et kontrollerende greb. I stedet for blot at aflede et angreb fanger og holder tsukami-uke den indkommende arm eller det indkommende håndled, immobiliserer modstanderen og skaber en øjeblikkelig mulighed for en kontrateknik. Hænderne åbnes typisk bredt i en klolignende form for at opfange og omslutte angrebet. I Empi kata (bevægelse 35) udføres tsukami-uke med yori-ashi (glidende skridt fremad) i fudō-dachi som en gribende morote kokō gamae (dobbelt tigermund-klarstilling) — de to åbne hænder er placeret til at gribe modstanderen før den springteknik, der straks følger. Kombinationen af fremadgående fremdrift, gribende hænder og det efterfølgende spring gør dette til en af de mest dramatiske sekvenser i kataen.",
-    "componentBreakdown": "掴み (tsukami) - 'gribe', 'tage fat' eller 'fange', fra verbet 掴む (tsukamu) 'at tage fat', 'at gribe' eller 'at fatte'; 受け (uke) - 'blokering' eller 'modtage'. Tilsammen beskriver de en blokering, der griber eller fanger det angribende lem i stedet for blot at aflede det."
+    "definition": "Gribende blokering; en forsvarsteknik, der samtidig blokerer og griber modstanderens angribende våben og dermed forvandler en ren forsvarshandling til et kontrollerende greb. I stedet for blot at aflede et angreb fanger og holder tsukami-uke den indkommende arm eller det indkommende håndled, immobiliserer modstanderen og skaber en øjeblikkelig mulighed for en kontrateknik. Hænderne åbnes typisk bredt i en klolignende form for at opfange og omslutte angrebet. I Empi kata (bevægelse 35) udføres tsukami-uke med yori-ashi (glidende skridt fremad) i fudō-dachi som en gribende morote kokō gamae (dobbelt tigermund-klarstilling) — de to åbne hænder er placeret til at gribe modstanderen før den springteknik, der straks følger. Kombinationen af fremadgående fremdrift, gribende hænder og det efterfølgende spring gør dette til en af de mest dramatiske sekvenser i kataen.",
+    "componentBreakdown": "掴み (tsukami) - 'gribe', 'tage fat' eller 'fange', fra verbet 掴む (tsukamu) 'at tage fat', 'at gribe' eller 'at fatte'; 受け (uke) - 'blokering' eller 'modtage'. Tilsammen beskriver de en blokering, der griber eller fanger det angribende våben i stedet for blot at aflede det."
   },
   "99": {
     "shortDescription": "Blokering på lavt niveau",
@@ -536,7 +536,7 @@
   },
   "108": {
     "shortDescription": "Begge knytnæver",
-    "definition": "Begge knytnæver; et forled, der angiver, at teknikken eller positionen involverer begge hænder holdt som knytnæver samtidig. Ryōken mødes oftest i sammensætningen ryōken-koshi-kamae (klarstilling med begge knytnæver ved hoften), som forekommer i Tekki Shodan som en forberedende position før kagi-zuki og det afsluttende dobbeltstød. I ryōken-migi-koshi-kamae føres begge knytnæver til højre hofte med venstre knytnæve øverst — knytnævens bagside vendt fremad — og højre knytnæve nederst med knytnævens bagside vendt nedad. Den symmetriske position ryōken-hidari-koshi-kamae placerer begge knytnæver ved venstre hofte med byttede roller. Den ladede, dobbeltsidige position spænder begge arme op til det efterfølgende kraftfulde, samtidige angreb.",
+    "definition": "Begge knytnæver; et forled, der angiver, at teknikken eller positionen involverer begge hænder holdt som knytnæver samtidig. Ryōken mødes oftest i sammensætningen ryōken-koshi-gamae (klarstilling med begge knytnæver ved hoften), som forekommer i Tekki Shodan som en forberedende position før kagi-zuki og det afsluttende dobbeltstød. I ryōken-migi-koshi-gamae føres begge knytnæver til højre hofte med venstre knytnæve øverst — knytnævens bagside vendt fremad — og højre knytnæve nederst med knytnævens bagside vendt nedad. Den symmetriske position ryōken-hidari-koshi-gamae placerer begge knytnæver ved venstre hofte med byttede roller. Den ladede, dobbeltsidige position spænder begge arme op til det efterfølgende kraftfulde, samtidige angreb.",
     "componentBreakdown": "両 (ryō) - 'begge' eller 'to'; 拳 (ken) - 'knytnæve'. Tilsammen betyder de 'begge knytnæver'. Sammenlign med ryō-shō (両掌), der betyder 'begge håndflader/åbne hænder', og ryō-te (両手), der betyder 'begge hænder' i generel forstand."
   },
   "109": {
@@ -551,8 +551,8 @@
   },
   "111": {
     "shortDescription": "Hofteklarstilling, garde i taljehøjde",
-    "definition": "Hofteklarstilling eller garde i taljehøjde; en forberedende holdning, hvor hænderne placeres i hoftehøjde, typisk med knytnæverne ved siden af taljen. Dette er en grundlæggende klarstilling i karate, der ofte bruges som udgangsposition, før teknikker udføres, eller som overgangsstilling mellem bevægelser. Positionen lægger vægt på korrekt hofteplacering og stabilitet i kernen, så udøveren er klar til at angribe eller forsvare sig. Koshi-kamae gør det muligt hurtigt at udføre slag- eller blokeringsteknikker, samtidig med at holdningen forbliver afbalanceret og centreret.",
-    "componentBreakdown": "腰 (koshi) - 'hofte', 'talje' eller 'lænd'; 構え (kamae) - 'holdning', 'stilling' eller 'klarstilling'. Tilsammen beskriver de en forberedende stilling med vægt på hoftens/taljens placering, som repræsenterer parathed og korrekt kropsholdning."
+    "definition": "Hofteklarstilling eller garde i taljehøjde; en forberedende holdning, hvor hænderne placeres i hoftehøjde, typisk med knytnæverne ved siden af taljen. Dette er en grundlæggende klarstilling i karate, der ofte bruges som udgangsposition, før teknikker udføres, eller som overgangsstilling mellem bevægelser. Positionen lægger vægt på korrekt hofteplacering og stabilitet i kernen, så udøveren er klar til at angribe eller forsvare sig. Koshi-gamae gør det muligt hurtigt at udføre slag- eller blokeringsteknikker, samtidig med at holdningen forbliver afbalanceret og centreret. Skrives også koshi-kamae; i sammensætningen udtales k i kamae som g (rendaku).",
+    "componentBreakdown": "腰 (koshi) - 'hofte', 'talje' eller 'lænd'; 構え (gamae, af kamae) - 'holdning', 'stilling' eller 'klarstilling'. Tilsammen beskriver de en forberedende stilling med vægt på hoftens/taljens placering, som repræsenterer parathed og korrekt kropsholdning."
   },
   "112": {
     "shortDescription": "Sidelæns snapspark, opadgående sidespark",
@@ -608,5 +608,145 @@
     "shortDescription": "Tilbagevendende bølge, fejende benløft",
     "definition": "Tilbagevendende bølge; et fejende spark, hvor den ene fod svippes op fra kiba-dachi og sættes ned igen i kiba-dachi. I Tekki Shodan (bevægelse 11, 13, 25 og 27) er knæet omdrejningspunktet: Foden løftes højt med en fjedrende bevægelse mod den nederste del af maven, indtil fodsålen vender opad, mens overkroppen, hænderne, hoftehøjden og den anden fod forbliver uændrede.",
     "componentBreakdown": "波 (nami) - 'bølge'; 返し (gaeshi/kaeshi) - 'vende tilbage' eller 'vende om'; k bliver til g i sammensatte ord. Tilsammen betyder de 'tilbagevendende bølge'."
+  },
+  "123": {
+    "shortDescription": "Kryds, krydset",
+    "definition": "Kryds eller krydset; bruges om teknikker og stillinger, hvor armene eller benene krydser hinanden. Ordet indgår i kōsa-dachi (krydset stilling), kōsa-uke (krydsblokering) og i trinnavne som 'Migi-ashi mae kōsa' i Tekki Shodan, hvor det bruges som kort form for den krydsede stilling.",
+    "componentBreakdown": "交 (kō) - 'krydse' eller 'blande'; 差 (sa) - 'forskel' eller 'indskyde imellem'. Tilsammen betyder de 'kryds' eller 'krydsning'."
+  },
+  "124": {
+    "shortDescription": "Underarmens bagside",
+    "definition": "Underarmens bagside; den ydre side af underarmen, der bruges som blokeringsflade. Den bruges i haiwan-uke (blokering med underarmens bagside), kaishu haiwan-uke i Heian Yondan og i Tekki Shodans haiwan jōdan nagashi-uke, hvor underarmens bagside afleder et angreb på højt niveau.",
+    "componentBreakdown": "背 (hai) - 'ryg' eller 'bagside'; 腕 (wan) - 'arm' eller 'underarm'. Tilsammen betyder de 'armens bagside'."
+  },
+  "125": {
+    "shortDescription": "Begge hænder, forstærket",
+    "definition": "Begge hænder; beskriver teknikker, hvor begge arme arbejder sammen, typisk ved at den ene arm udfører teknikken, mens den anden forstærker den (f.eks. med knytnæven mod albuen eller underarmen). Ordet indgår i morote-uke, morote-tate-uke og morote-soto-uke.",
+    "componentBreakdown": "諸 (moro) - 'begge' eller 'alle'; 手 (te) - 'hånd'. Tilsammen betyder de 'begge hænder'."
+  },
+  "126": {
+    "shortDescription": "Forstærket lodret blokering",
+    "definition": "Forstærket lodret blokering; en lodret underarmsblokering på mellemste niveau, hvor den anden knytnæve bliver under den blokerende arms albue som forstærkning. I Tekki Shodan (bevægelse 11 og 25) udføres den i kiba-dachi lige efter nami-gaeshi.",
+    "componentBreakdown": "諸手 (morote) - 'begge hænder'; 縦 (tate) - 'lodret'; 受け (uke) - 'blokering'. Tilsammen beskriver de en lodret blokering, der støttes af den anden hånd."
+  },
+  "127": {
+    "shortDescription": "Forstærket udvendig blokering",
+    "definition": "Forstærket udvendig blokering; en blokering på mellemste niveau udefra og ind, hvor den anden knytnæve holdes under den blokerende arms albue som støtte. I Tekki Shodan (bevægelse 27) udføres den i kiba-dachi efter nami-gaeshi.",
+    "componentBreakdown": "諸手 (morote) - 'begge hænder'; 外 (soto) - 'udvendig'; 受け (uke) - 'blokering'. Tilsammen beskriver de en udvendig blokering, der støttes af den anden hånd."
+  },
+  "128": {
+    "shortDescription": "Krydsblokering på lavt niveau",
+    "definition": "Krydsblokering på lavt niveau; en nedadgående blokering med krydsede håndled, der stopper et lavt angreb som f.eks. et fremadspark mellem underarmene. Den udføres med knyttede hænder i Heian Yondan, Heian Godan og Jion og kan også bruges som angreb mod modstanderens skinneben.",
+    "componentBreakdown": "下段 (gedan) - 'lavt niveau'; 十字 (jūji) - 'kryds' (formet som tegnet 十); 受け (uke) - 'blokering'. Tilsammen beskriver de en krydset blokering på lavt niveau."
+  },
+  "129": {
+    "shortDescription": "Blokering med underarmens bagside og åben hånd",
+    "definition": "Blokering med underarmens bagside og åben hånd; en blokering på højt niveau med underarmens bagside og åben hånd, mens den anden åbne hånd holdes foran panden. Den indleder Heian Yondan, hvor den udføres langsomt i kōkutsu-dachi med te-ashi-dōji (hænder og fødder når frem samtidig).",
+    "componentBreakdown": "開手 (kaishu) - 'åben hånd'; 背腕 (haiwan) - 'armens bagside'; 受け (uke) - 'blokering'. Tilsammen beskriver de en blokering med armens bagside og åben hånd."
+  },
+  "130": {
+    "shortDescription": "Albueslag fremad",
+    "definition": "Albueslag fremad; et albueslag, der føres lige frem eller på tværs af kroppen, ofte ind i den anden hånds åbne håndflade. Det findes i Heian Yondan, Bassai Dai og Tekki Shodan.",
+    "componentBreakdown": "前 (mae) - 'foran' eller 'fremad'; 猿臂 (empi) - 'albue' (bogstaveligt 'abearm'); 打ち (uchi) - 'slag'. Tilsammen beskriver de et albueslag fremad."
+  },
+  "131": {
+    "shortDescription": "Krydsblokering",
+    "definition": "Krydsblokering; en blokering med armene krydset ved håndleddene. I Kanku Dai udføres den som jōdan kōsa-uke over hovedet med åbne hænder og håndryggene mod hinanden.",
+    "componentBreakdown": "交差 (kōsa) - 'kryds'; 受け (uke) - 'blokering'. Tilsammen beskriver de en blokering med krydsede arme."
+  },
+  "132": {
+    "shortDescription": "Nedadgående blokering",
+    "definition": "Nedadgående blokering; en nedadgående blokering, hvor underarmen eller knytnæven trykkes ned på det angribende våben ovenfra. I Jion (bevægelse 43–45) løftes knytnæven over hovedet og føres ned samtidig med fumikomi ind i kiba-dachi.",
+    "componentBreakdown": "落とし (otoshi) - 'falde' eller 'lade falde'; 受け (uke) - 'blokering'. Tilsammen beskriver de en blokering, der falder ned på angrebet."
+  },
+  "133": {
+    "shortDescription": "Nedadgående stød",
+    "definition": "Nedadgående stød; et stød, der føres i en nedadgående bane. I Empi følger det efter nagashi-uke i kōsa-dachi, og i Kanku Dai udføres det i kiba-dachi med krydsede håndled.",
+    "componentBreakdown": "落とし (otoshi) - 'falde'; 突き (zuki) - 'stød'. Tilsammen beskriver de et stød, der føres nedad."
+  },
+  "134": {
+    "shortDescription": "Håndrod",
+    "definition": "Håndrod; den nederste del af håndfladen lige over håndleddet, der bruges som hård slag- og blokeringsflade med fingrene bøjet tilbage. Den bruges i teishō-uke, teishō awase-uke og teishō yoko-uke i Empi og Jion.",
+    "componentBreakdown": "底 (tei) - 'bund' eller 'basis'; 掌 (shō) - 'håndflade'. Tilsammen betyder de 'håndfladens basis'."
+  },
+  "135": {
+    "shortDescription": "Håndrodsblokering",
+    "definition": "Håndrodsblokering; en blokering med håndfladens nederste del. I Empi udføres den opad og nedad (teishō awase-uke), og i Jion som en cirkulær sideblokering (teishō yoko-uke) i kiba-dachi, drevet af hoftens rotation.",
+    "componentBreakdown": "底掌 (teishō) - 'håndrod'; 受け (uke) - 'blokering'. Tilsammen beskriver de en blokering med håndroden."
+  },
+  "136": {
+    "shortDescription": "Håndled",
+    "definition": "Håndled; bruges både som blokeringsflade, som i tekubi kake-uke (krogblokering med håndleddet) i Bassai Dai, og som slagflade, som i tekubi sashi uchi i Empi.",
+    "componentBreakdown": "手 (te) - 'hånd'; 首 (kubi) - 'hals'. Tilsammen betyder de 'håndens hals', altså håndleddet."
+  },
+  "137": {
+    "shortDescription": "Håndledsslag",
+    "definition": "Håndledsslag; et slag med det bøjede håndled. I Empi (bevægelse 15) udføres det som et håndledsslag på højt niveau ind i den åbne venstre håndflade, mens man står på venstre ben, med kiai.",
+    "componentBreakdown": "手首 (tekubi) - 'håndled'; 打ち (uchi) - 'slag'. Tilsammen beskriver de et slag med håndleddet."
+  },
+  "138": {
+    "shortDescription": "Lodret baghåndsknoslag",
+    "definition": "Lodret baghåndsknoslag; et slag med bagsiden af knytnæven, der udføres i et lodret plan, fra albuen opad og fremad. I Heian Sandan (bevægelse 13, 15 og 17) føres knytnæven tilbage til bæltet efter hvert slag.",
+    "componentBreakdown": "裏拳 (uraken) - 'bagsiden af knytnæven'; 縦 (tate) - 'lodret'; 打ち (uchi) - 'slag'. Tilsammen beskriver de et baghåndsknoslag i det lodrette plan."
+  },
+  "139": {
+    "shortDescription": "Cirkulært knivhåndsslag",
+    "definition": "Cirkulært knivhåndsslag; et slag med kanten af den åbne hånd i en cirkulær bane, som regel mod halsen eller tindingen. I Heian Yondan og Kanku Dai udføres det på jōdan-niveau sammen med shutō-age-uke med den anden hånd.",
+    "componentBreakdown": "手刀 (shutō) - 'knivhånd'; 回し (mawashi) - 'drejende' eller 'cirkulær'; 打ち (uchi) - 'slag'. Tilsammen beskriver de et cirkulært knivhåndsslag."
+  },
+  "140": {
+    "shortDescription": "Fejende blokering på lavt niveau bagud",
+    "definition": "Fejende blokering på lavt niveau bagud; en gedan-barai udført bagud, ofte med en 180° drejning for at møde en angriber bagfra. I Empi (bevægelse 8, 12 og 28) strækkes det bageste ben kraftfuldt, mens låret og overkroppen drejer.",
+    "componentBreakdown": "後ろ (ushiro) - 'bag' eller 'bagud'; 下段 (gedan) - 'lavt niveau'; 払い (barai) - 'fejning'. Tilsammen beskriver de en fejende blokering på lavt niveau bagud."
+  },
+  "141": {
+    "shortDescription": "Manji-formet dobbeltblokering",
+    "definition": "Dobbeltblokering, hvor den ene arm blokerer på jōdan-niveau til den ene side og den anden arm på gedan-niveau til den anden side, så armene danner det buddhistiske manji-symbol. Den udføres i kōkutsu-dachi i Jion og i SKIF-versionen af Kanku Dai.",
+    "componentBreakdown": "卍 (manji) - det buddhistiske manji-symbol; 受け (uke) - 'blokering'. Tilsammen beskriver de en blokering, hvor armstillingen ligner manji."
+  },
+  "142": {
+    "shortDescription": "Holdning, klarstilling",
+    "definition": "Holdning eller klarstilling; beskriver, hvordan kroppen og hænderne holdes klar til handling. Ordet bruges alene i trinnavne (f.eks. 'mune mae kamae', klarstilling foran brystet) og i sammensætninger som koshi-gamae og jūji-gamae, hvor k bliver til g.",
+    "componentBreakdown": "構え (kamae) - 'holdning', 'stilling' eller 'parathed'; af 構える (kamaeru) 'indtage en stilling'."
+  },
+  "143": {
+    "shortDescription": "Knæspark",
+    "definition": "Knæspark; et slag med knæet, som regel ført opad mod modstanderens mave eller ansigt, mens modstanderen trækkes ind. Det findes i Kanku Dai; se også hiza age-ate i Heian Yondan.",
+    "componentBreakdown": "膝 (hiza) - 'knæ'; 当て (ate) - 'ramme' eller 'slag'. Tilsammen beskriver de et slag med knæet."
+  },
+  "144": {
+    "shortDescription": "Ned på begge hænder",
+    "definition": "Ned på begge hænder; en teknik i Kanku Dai (bevægelse 43), hvor kroppen sænkes hurtigt, og begge hænder, formet som en trekant, sættes i gulvet for at undgå et angreb, mens blikket er rettet fremad.",
+    "componentBreakdown": "両手 (ryōte) - 'begge hænder'; 伏せ (fuse) - 'ligge med ansigtet nedad' eller 'dukke sig'. Tilsammen beskriver de at gå ned på begge hænder."
+  },
+  "145": {
+    "shortDescription": "Dobbelt flyvespark",
+    "definition": "Dobbelt flyvespark; et springspark, hvor der udføres to fremadspark i luften, først med det ene ben og derefter med det andet. Det er kiai-teknikken i Kanku Dai (bevægelse 65).",
+    "componentBreakdown": "二段 (nidan) - 'to niveauer' eller 'to trin'; 飛び (tobi) - 'spring'; 蹴り (geri) - 'spark'. Tilsammen beskriver de et spark i to trin under et spring."
+  },
+  "146": {
+    "shortDescription": "Roterende højdespring",
+    "definition": "Roterende højdespring; et spring opad med en hel drejning i luften. I Empi (bevægelse 36) udføres det med kiai og ender i kōkutsu-dachi med shutō-uke på mellemste niveau.",
+    "componentBreakdown": "上方 (jōhō) - 'opad'; 回転 (kaiten) - 'rotation'; 飛び (tobi) - 'spring'. Tilsammen beskriver de et roterende spring opad."
+  },
+  "147": {
+    "shortDescription": "Begge",
+    "definition": "Begge; et forled, der angiver, at begge hænder, arme eller fødder bruges, som i ryō ken (begge knytnæver), ryō shō (begge håndflader) og ryōte (begge hænder).",
+    "componentBreakdown": "両 (ryō) - 'begge' eller 'par'."
+  },
+  "148": {
+    "shortDescription": "Pande",
+    "definition": "Pande; bruges som referencepunkt for håndpositioner, som i hitai-mae (foran panden) og 'hitai naname ue ni' (skråt over panden) i Kanku Dai.",
+    "componentBreakdown": "額 (hitai) - 'pande'."
+  },
+  "149": {
+    "shortDescription": "Bryst",
+    "definition": "Bryst; bruges som referencepunkt for håndpositioner, som i 'mune mae kamae' (klarstilling foran brystet) i Kanku Dai.",
+    "componentBreakdown": "胸 (mune) - 'bryst'."
+  },
+  "150": {
+    "shortDescription": "Albue",
+    "definition": "Albue; det almindelige ord for albue, der bruges i trinnavne til at beskrive håndpositioner i forhold til albuen, som i 'migi hiji mae-zoe' i Jion. Som slagteknik kaldes albuen som regel empi.",
+    "componentBreakdown": "肘 (hiji) - 'albue'."
   }
 }

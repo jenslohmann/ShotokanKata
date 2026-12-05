@@ -832,13 +832,13 @@
     },
     {
       "id": 111,
-      "term": "Koshi-kamae",
+      "term": "Koshi-gamae",
       "japaneseName": "腰構え",
-      "hiraganaName": "こしかまえ",
+      "hiraganaName": "こしがまえ",
       "shortDescription": "Hip ready position, waist-level guard stance",
-      "definition": "Hip ready position or waist-level guard stance; a preparatory posture where the hands are positioned at hip level, typically with fists at the sides of the waist. This is a fundamental ready position in karate, often used as a starting position before executing techniques or as a transitional stance between movements. The position emphasizes proper hip alignment and core stability, with the practitioner ready to launch attacks or defend. Koshi-kamae allows for quick deployment of punching, blocking, or striking techniques while maintaining a balanced and centered posture.",
+      "definition": "Hip ready position or waist-level guard stance; a preparatory posture where the hands are positioned at hip level, typically with fists at the sides of the waist. This is a fundamental ready position in karate, often used as a starting position before executing techniques or as a transitional stance between movements. The position emphasizes proper hip alignment and core stability, with the practitioner ready to launch attacks or defend. Koshi-gamae allows for quick deployment of punching, blocking, or striking techniques while maintaining a balanced and centered posture. Also written koshi-kamae; in the compound the k of kamae is pronounced g (rendaku).",
       "category": "stances",
-      "componentBreakdown": "腰 (koshi) - 'hip', 'waist', or 'lower back'; 構え (kamae) - 'posture', 'stance', or 'ready position'. Together they describe a preparatory stance with emphasis on the hip/waist positioning, representing readiness and proper body alignment."
+      "componentBreakdown": "腰 (koshi) - 'hip', 'waist', or 'lower back'; 構え (gamae, from kamae) - 'posture', 'stance', or 'ready position'. Together they describe a preparatory stance with emphasis on the hip/waist positioning, representing readiness and proper body alignment."
     },
     {
       "id": 112,
@@ -1106,7 +1106,7 @@
       "japaneseName": "両拳",
       "hiraganaName": "りょうけん",
       "shortDescription": "Both fists",
-      "definition": "Both fists; a prefix indicating that the technique or position involves both hands simultaneously held as fists. Ryōken is most commonly encountered in the compound ryōken-koshi-kamae (both fists at hip ready position), which appears in Tekki Shodan as a preparatory position before the kagi-zuki and the final double punch. In ryōken-migi-koshi-kamae, both fists are brought to the right hip with the left fist on top — back of fist facing forward — and the right fist below with back of fist facing downwards. The symmetric position ryōken-hidari-koshi-kamae places both fists at the left hip with reversed roles. The loaded bilateral position coils both arms for the subsequent powerful simultaneous attack.",
+      "definition": "Both fists; a prefix indicating that the technique or position involves both hands simultaneously held as fists. Ryōken is most commonly encountered in the compound ryōken-koshi-gamae (both fists at hip ready position), which appears in Tekki Shodan as a preparatory position before the kagi-zuki and the final double punch. In ryōken-migi-koshi-gamae, both fists are brought to the right hip with the left fist on top — back of fist facing forward — and the right fist below with back of fist facing downwards. The symmetric position ryōken-hidari-koshi-gamae places both fists at the left hip with reversed roles. The loaded bilateral position coils both arms for the subsequent powerful simultaneous attack.",
       "category": "techniques",
       "componentBreakdown": "両 (ryō) - 'both' or 'two'; 拳 (ken) - 'fist'. Together they mean 'both fists'. Compare with ryō-shō (両掌) meaning 'both palms/hands open', and ryō-te (両手) meaning 'both hands' in a general sense."
     },
@@ -1219,6 +1219,286 @@
       "definition": "Returning wave; a sweeping kick in which one foot is snapped up from kiba-dachi and set down again in kiba-dachi. In Tekki Shodan (moves 11, 13, 25 and 27) the knee is the pivot point: the foot is lifted high with a springing motion toward the lower abdomen until the sole faces upward, while the upper body, the hands, the hip level and the other foot stay unchanged.",
       "category": "kicks",
       "componentBreakdown": "波 (nami) - 'wave'; 返し (gaeshi/kaeshi) - 'return' or 'turn back'; the k becomes g in compounds. Together they mean 'returning wave'."
+    },
+    {
+      "id": 123,
+      "term": "Kōsa",
+      "japaneseName": "交差",
+      "hiraganaName": "こうさ",
+      "shortDescription": "Crossing, crossed",
+      "definition": "Crossing or crossed; used for techniques and positions where the arms or legs cross each other. It appears in kōsa-dachi (cross-legged stance), kōsa-uke (cross block) and in step names such as 'Migi-ashi mae kōsa' in Tekki Shodan, where it is used as a short form of the cross-legged stance.",
+      "category": "general",
+      "componentBreakdown": "交 (kō) - 'cross' or 'mix'; 差 (sa) - 'difference' or 'insert between'. Together they mean 'crossing' or 'intersection'."
+    },
+    {
+      "id": 124,
+      "term": "Haiwan",
+      "japaneseName": "背腕",
+      "hiraganaName": "はいわん",
+      "shortDescription": "Back of the forearm",
+      "definition": "Back of the forearm; the outer (back) side of the forearm used as a blocking surface. It is used in haiwan-uke (back-arm block), kaishu haiwan-uke in Heian Yondan, and in Tekki Shodan's haiwan jōdan nagashi-uke, where the back of the forearm deflects an upper-level attack.",
+      "category": "general",
+      "componentBreakdown": "背 (hai) - 'back'; 腕 (wan) - 'arm' or 'forearm'. Together they mean 'back of the arm'."
+    },
+    {
+      "id": 125,
+      "term": "Morote",
+      "japaneseName": "諸手",
+      "hiraganaName": "もろて",
+      "shortDescription": "Both hands, augmented",
+      "definition": "Both hands; describes techniques performed with both arms working together, typically one arm executing the technique while the other reinforces it (for example the fist supporting the elbow or forearm). It appears in morote-uke, morote-tate-uke and morote-soto-uke.",
+      "category": "general",
+      "componentBreakdown": "諸 (moro) - 'both' or 'all'; 手 (te) - 'hand'. Together they mean 'both hands'."
+    },
+    {
+      "id": 126,
+      "term": "Morote-tate-uke",
+      "japaneseName": "諸手縦受け",
+      "hiraganaName": "もろてたてうけ",
+      "shortDescription": "Augmented vertical block",
+      "definition": "Augmented vertical block; a middle-level vertical forearm block in which the other fist stays under the elbow of the blocking arm for reinforcement. In Tekki Shodan (moves 11 and 25) it is performed in kiba-dachi straight after nami-gaeshi.",
+      "category": "blocks",
+      "componentBreakdown": "諸手 (morote) - 'both hands'; 縦 (tate) - 'vertical'; 受け (uke) - 'block'. Together they describe a vertical block supported by the other hand."
+    },
+    {
+      "id": 127,
+      "term": "Morote-soto-uke",
+      "japaneseName": "諸手外受け",
+      "hiraganaName": "もろてそとうけ",
+      "shortDescription": "Augmented outside block",
+      "definition": "Augmented outside block; a middle-level block from the outside inward, with the other fist kept under the elbow of the blocking arm for support. In Tekki Shodan (move 27) it is performed in kiba-dachi after nami-gaeshi.",
+      "category": "blocks",
+      "componentBreakdown": "諸手 (morote) - 'both hands'; 外 (soto) - 'outside'; 受け (uke) - 'block'. Together they describe an outside block supported by the other hand."
+    },
+    {
+      "id": 128,
+      "term": "Gedan-jūji-uke",
+      "japaneseName": "下段十字受け",
+      "hiraganaName": "げだんじゅうじうけ",
+      "shortDescription": "Low-level X-block",
+      "definition": "Low-level X-block; a downward block with the wrists crossed, stopping a low attack such as a front kick between the forearms. It is performed with closed fists in Heian Yondan, Heian Godan and Jion, and can also be used as an attack against the opponent's shins.",
+      "category": "blocks",
+      "componentBreakdown": "下段 (gedan) - 'lower level'; 十字 (jūji) - 'cross' (shaped like the character 十); 受け (uke) - 'block'. Together they describe a crossed block at low level."
+    },
+    {
+      "id": 129,
+      "term": "Kaishu-haiwan-uke",
+      "japaneseName": "開手背腕受け",
+      "hiraganaName": "かいしゅはいわんうけ",
+      "shortDescription": "Open-hand back-arm block",
+      "definition": "Open-hand back-arm block; a high-level block with the back of the forearm and the hand open, while the other open hand is held in front of the forehead. It opens Heian Yondan, where it is performed slowly in kōkutsu-dachi with te-ashi-dōji (hands and feet arriving together).",
+      "category": "blocks",
+      "componentBreakdown": "開手 (kaishu) - 'open hand'; 背腕 (haiwan) - 'back of the arm'; 受け (uke) - 'block'. Together they describe a block with the back of the arm and an open hand."
+    },
+    {
+      "id": 130,
+      "term": "Mae-empi-uchi",
+      "japaneseName": "前猿臂打ち",
+      "hiraganaName": "まええんぴうち",
+      "shortDescription": "Forward elbow strike",
+      "definition": "Forward elbow strike; an elbow strike driven straight forward or across the body, often into the open palm of the other hand. It is found in Heian Yondan, Bassai Dai and Tekki Shodan.",
+      "category": "strikes",
+      "componentBreakdown": "前 (mae) - 'front' or 'forward'; 猿臂 (empi) - 'elbow' (literally 'monkey arm'); 打ち (uchi) - 'strike'. Together they describe a forward elbow strike."
+    },
+    {
+      "id": 131,
+      "term": "Kōsa-uke",
+      "japaneseName": "交差受け",
+      "hiraganaName": "こうさうけ",
+      "shortDescription": "Cross block",
+      "definition": "Cross block; a block with the arms crossed at the wrists. In Kanku Dai it is performed as jōdan kōsa-uke above the head with open hands, backs of the hands toward each other.",
+      "category": "blocks",
+      "componentBreakdown": "交差 (kōsa) - 'crossing'; 受け (uke) - 'block'. Together they describe a block with crossed arms."
+    },
+    {
+      "id": 132,
+      "term": "Otoshi-uke",
+      "japaneseName": "落とし受け",
+      "hiraganaName": "おとしうけ",
+      "shortDescription": "Dropping block",
+      "definition": "Dropping block; a downward block in which the forearm or fist drops onto the attacking limb from above. In Jion (moves 43–45) the fist is lifted above the head and dropped down at the same time as fumikomi into kiba-dachi.",
+      "category": "blocks",
+      "componentBreakdown": "落とし (otoshi) - 'dropping' or 'letting fall'; 受け (uke) - 'block'. Together they describe a block that drops down onto the attack."
+    },
+    {
+      "id": 133,
+      "term": "Otoshi-zuki",
+      "japaneseName": "落とし突き",
+      "hiraganaName": "おとしづき",
+      "shortDescription": "Dropping punch",
+      "definition": "Dropping punch; a punch delivered on a downward path. In Empi it follows nagashi-uke in kōsa-dachi, and in Kanku Dai it is performed in kiba-dachi with the wrists crossing.",
+      "category": "punches",
+      "componentBreakdown": "落とし (otoshi) - 'dropping'; 突き (zuki) - 'thrust' or 'punch'. Together they describe a punch delivered downward."
+    },
+    {
+      "id": 134,
+      "term": "Teishō",
+      "japaneseName": "底掌",
+      "hiraganaName": "ていしょう",
+      "shortDescription": "Palm heel",
+      "definition": "Palm heel; the base of the palm, just above the wrist, used as a hard striking and blocking surface with the fingers bent back. It is used in teishō-uke, teishō awase-uke and teishō yoko-uke in Empi and Jion.",
+      "category": "general",
+      "componentBreakdown": "底 (tei) - 'bottom' or 'base'; 掌 (shō) - 'palm'. Together they mean 'base of the palm'."
+    },
+    {
+      "id": 135,
+      "term": "Teishō-uke",
+      "japaneseName": "底掌受け",
+      "hiraganaName": "ていしょううけ",
+      "shortDescription": "Palm heel block",
+      "definition": "Palm heel block; a block using the base of the palm. In Empi it is performed upward and downward (teishō awase-uke), and in Jion as a circular side block (teishō yoko-uke) in kiba-dachi, powered by the hip rotation.",
+      "category": "blocks",
+      "componentBreakdown": "底掌 (teishō) - 'palm heel'; 受け (uke) - 'block'. Together they describe a block with the palm heel."
+    },
+    {
+      "id": 136,
+      "term": "Tekubi",
+      "japaneseName": "手首",
+      "hiraganaName": "てくび",
+      "shortDescription": "Wrist",
+      "definition": "Wrist; used both as a blocking surface, as in tekubi kake-uke (wrist hooking block) in Bassai Dai, and as a striking surface, as in tekubi sashi uchi in Empi.",
+      "category": "general",
+      "componentBreakdown": "手 (te) - 'hand'; 首 (kubi) - 'neck'. Together they mean 'the neck of the hand', i.e. the wrist."
+    },
+    {
+      "id": 137,
+      "term": "Tekubi-uchi",
+      "japaneseName": "手首打ち",
+      "hiraganaName": "てくびうち",
+      "shortDescription": "Wrist strike",
+      "definition": "Wrist strike; a strike with the bent wrist. In Empi (move 15) it is performed as a high-level wrist strike into the open left palm while balancing on the left leg, with kiai.",
+      "category": "strikes",
+      "componentBreakdown": "手首 (tekubi) - 'wrist'; 打ち (uchi) - 'strike'. Together they describe a strike with the wrist."
+    },
+    {
+      "id": 138,
+      "term": "Uraken-tate-uchi",
+      "japaneseName": "裏拳縦打ち",
+      "hiraganaName": "うらけんたてうち",
+      "shortDescription": "Vertical back-fist strike",
+      "definition": "Vertical back-fist strike; a back-fist strike delivered in a vertical plane, from the elbow upward and forward. In Heian Sandan (moves 13, 15 and 17) the fist is brought back to the belt after each strike.",
+      "category": "strikes",
+      "componentBreakdown": "裏拳 (uraken) - 'back fist'; 縦 (tate) - 'vertical'; 打ち (uchi) - 'strike'. Together they describe a back-fist strike in the vertical plane."
+    },
+    {
+      "id": 139,
+      "term": "Shutō-mawashi-uchi",
+      "japaneseName": "手刀回し打ち",
+      "hiraganaName": "しゅとうまわしうち",
+      "shortDescription": "Circular knife-hand strike",
+      "definition": "Circular knife-hand strike; a strike with the edge of the open hand on a circular path, usually to the neck or temple. In Heian Yondan and Kanku Dai it is performed at jōdan level together with shutō-age-uke of the other hand.",
+      "category": "strikes",
+      "componentBreakdown": "手刀 (shutō) - 'knife hand'; 回し (mawashi) - 'turning' or 'circular'; 打ち (uchi) - 'strike'. Together they describe a circular knife-hand strike."
+    },
+    {
+      "id": 140,
+      "term": "Ushiro-gedan-barai",
+      "japaneseName": "後ろ下段払い",
+      "hiraganaName": "うしろげだんばらい",
+      "shortDescription": "Rear low-level sweeping block",
+      "definition": "Rear low-level sweeping block; a gedan-barai performed toward the rear, often turning 180° to face an attacker from behind. In Empi (moves 8, 12 and 28) the rear leg is extended powerfully while the thigh and torso rotate.",
+      "category": "blocks",
+      "componentBreakdown": "後ろ (ushiro) - 'back' or 'behind'; 下段 (gedan) - 'lower level'; 払い (barai) - 'sweep'. Together they describe a low sweeping block to the rear."
+    },
+    {
+      "id": 141,
+      "term": "Manji-uke",
+      "japaneseName": "卍受け",
+      "hiraganaName": "まんじうけ",
+      "shortDescription": "Swastika-shaped double block",
+      "definition": "Double block with one arm blocking jōdan to one side and the other arm blocking gedan to the other side, so the arms form the shape of the Buddhist manji symbol. It is performed in kōkutsu-dachi in Jion, and in the SKIF version of Kanku Dai.",
+      "category": "blocks",
+      "componentBreakdown": "卍 (manji) - the Buddhist manji symbol; 受け (uke) - 'block'. Together they describe a block whose arm position resembles the manji."
+    },
+    {
+      "id": 142,
+      "term": "Kamae",
+      "japaneseName": "構え",
+      "hiraganaName": "かまえ",
+      "shortDescription": "Posture, ready position",
+      "definition": "Posture or ready position; describes how the body and hands are held, ready to act. It is used on its own in step names (for example 'mune mae kamae', ready position in front of the chest) and in compounds such as koshi-gamae and jūji-gamae, where the k becomes g (rendaku).",
+      "category": "general",
+      "componentBreakdown": "構え (kamae) - 'posture', 'stance' or 'readiness'; from 構える (kamaeru) 'to take a stance'."
+    },
+    {
+      "id": 143,
+      "term": "Hiza-ate",
+      "japaneseName": "膝当て",
+      "hiraganaName": "ひざあて",
+      "shortDescription": "Knee strike",
+      "definition": "Knee strike; a strike with the knee, usually driven upward into the opponent's midsection or face while pulling the opponent in. It appears in Kanku Dai; see also hiza age-ate in Heian Yondan.",
+      "category": "strikes",
+      "componentBreakdown": "膝 (hiza) - 'knee'; 当て (ate) - 'hit' or 'strike'. Together they describe a strike with the knee."
+    },
+    {
+      "id": 144,
+      "term": "Ryōte-fuse",
+      "japaneseName": "両手伏せ",
+      "hiraganaName": "りょうてふせ",
+      "shortDescription": "Dropping to the floor on both hands",
+      "definition": "Dropping down onto both hands; a technique in Kanku Dai (move 43) where the body is lowered quickly and both hands, formed into a triangle, are placed on the floor to avoid an attack, with the gaze directed forward.",
+      "category": "techniques",
+      "componentBreakdown": "両手 (ryōte) - 'both hands'; 伏せ (fuse) - 'lying face down' or 'ducking'. Together they describe going down onto both hands."
+    },
+    {
+      "id": 145,
+      "term": "Nidan-tobi-geri",
+      "japaneseName": "二段飛び蹴り",
+      "hiraganaName": "にだんとびげり",
+      "shortDescription": "Double flying kick",
+      "definition": "Double flying kick; a jumping kick in which two front kicks are delivered in the air, first with one leg and then with the other. It is the kiai technique in Kanku Dai (move 65).",
+      "category": "kicks",
+      "componentBreakdown": "二段 (nidan) - 'two levels' or 'two steps'; 飛び (tobi) - 'jumping'; 蹴り (geri) - 'kick'. Together they describe a two-stage jumping kick."
+    },
+    {
+      "id": 146,
+      "term": "Jōhō-kaiten-tobi",
+      "japaneseName": "上方回転飛び",
+      "hiraganaName": "じょうほうかいてんとび",
+      "shortDescription": "Rotating high jump",
+      "definition": "Rotating high jump; a jump upward with a full turn in the air. In Empi (move 36) it is performed with kiai and ends in kōkutsu-dachi with a middle-level shutō-uke.",
+      "category": "techniques",
+      "componentBreakdown": "上方 (jōhō) - 'upward'; 回転 (kaiten) - 'rotation'; 飛び (tobi) - 'jump'. Together they describe a rotating jump upward."
+    },
+    {
+      "id": 147,
+      "term": "Ryō",
+      "japaneseName": "両",
+      "hiraganaName": "りょう",
+      "shortDescription": "Both",
+      "definition": "Both; a prefix meaning that both hands, arms or feet are used, as in ryō ken (both fists), ryō shō (both palms) and ryōte (both hands).",
+      "category": "general",
+      "componentBreakdown": "両 (ryō) - 'both' or 'pair'."
+    },
+    {
+      "id": 148,
+      "term": "Hitai",
+      "japaneseName": "額",
+      "hiraganaName": "ひたい",
+      "shortDescription": "Forehead",
+      "definition": "Forehead; used as a reference point for hand positions, as in hitai-mae (in front of the forehead) and 'hitai naname ue ni' (diagonally above the forehead) in Kanku Dai.",
+      "category": "general",
+      "componentBreakdown": "額 (hitai) - 'forehead'."
+    },
+    {
+      "id": 149,
+      "term": "Mune",
+      "japaneseName": "胸",
+      "hiraganaName": "むね",
+      "shortDescription": "Chest",
+      "definition": "Chest; used as a reference point for hand positions, as in 'mune mae kamae' (ready position in front of the chest) in Kanku Dai.",
+      "category": "general",
+      "componentBreakdown": "胸 (mune) - 'chest' or 'breast'."
+    },
+    {
+      "id": 150,
+      "term": "Hiji",
+      "japaneseName": "肘",
+      "hiraganaName": "ひじ",
+      "shortDescription": "Elbow",
+      "definition": "Elbow; the everyday word for elbow, used in step names to describe hand positions relative to the elbow, as in 'migi hiji mae-zoe' in Jion. As a striking technique the elbow is usually called empi.",
+      "category": "general",
+      "componentBreakdown": "肘 (hiji) - 'elbow'."
     }
   ]
 }

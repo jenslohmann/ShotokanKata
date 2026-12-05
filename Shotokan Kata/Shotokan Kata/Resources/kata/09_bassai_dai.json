@@ -175,13 +175,13 @@
     },
     {
       "sequence": 8,
-      "japaneseName": "Migi koshi-kamae",
+      "japaneseName": "Migi koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryō-ken migi koshi-kamae",
-          "hiragana": "みぎ こしかまえ",
+          "technique": "Ryō-ken migi koshi-gamae",
+          "hiragana": "みぎ こしがまえ",
           "stance": "Hachiji-dachi",
           "stanceHiragana": "はちじだち",
           "description": "Bring the left foot inward towards the right foot in the hachiji-dachi position, while bringing the left fist vertical on the right fist in hikite at the hip right",
@@ -368,8 +368,8 @@
           "order": 2,
           "technique": "Migi sokutō gedan kekomi",
           "hiragana": "みぎ そくとう げだん けこみ",
-          "stance": "Hidari-achi-dachi",
-          "stanceHiragana": "ひだりあちだち",
+          "stance": "Hidari ashi-dachi",
+          "stanceHiragana": "ひだり あしだち",
           "description": "The thrust kick is aimed at slightly above the hipbone. KIAI at the end of this movement.",
           "icon": "arrow.up.circle.fill"
         }
@@ -587,16 +587,16 @@
     },
     {
       "sequence": 32,
-      "japaneseName": "Hidari koshi-kamae",
+      "japaneseName": "Hidari koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari koshi-kamae",
-          "hiragana": "ひだり こしかまえ",
+          "technique": "Hidari koshi-gamae",
+          "hiragana": "ひだり こしがまえ",
           "stance": "Migi-ashi zenkutsu",
           "stanceHiragana": "みぎあし ぜんくつ",
-          "description": "Turn the head to the right by slightly moving the right foot to arrive in zenkutsu-dachi position. At the same time, pull the fists above the left hip, right fist standing above the left fist in hikite (koshi-kamae)",
+          "description": "Turn the head to the right by slightly moving the right foot to arrive in zenkutsu-dachi position. At the same time, pull the fists above the left hip, right fist standing above the left fist in hikite (koshi-gamae)",
           "icon": "hand.wave.fill"
         }
       ]
@@ -619,16 +619,16 @@
     },
     {
       "sequence": 34,
-      "japaneseName": "Migi koshi-kamae",
+      "japaneseName": "Migi koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Migi koshi-kamae",
-          "hiragana": "みぎ こしかまえ",
+          "technique": "Migi koshi-gamae",
+          "hiragana": "みぎ こしがまえ",
           "stance": "Heisoku-dachi",
           "stanceHiragana": "へいそくだち",
-          "description": "Bring the right foot back against the left foot in the heisoku-dachi position, while bringing the 2 fists above the right hip, left fist standing above the right fist in hikite (koshi-kamae)",
+          "description": "Bring the right foot back against the left foot in the heisoku-dachi position, while bringing the 2 fists above the right hip, left fist standing above the right fist in hikite (koshi-gamae)",
           "icon": "hand.wave.fill"
         }
       ]
@@ -660,16 +660,16 @@
     },
     {
       "sequence": 36,
-      "japaneseName": "Hidari koshi-kamae",
+      "japaneseName": "Hidari koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari koshi-kamae",
-          "hiragana": "ひだり こしかまえ",
+          "technique": "Hidari koshi-gamae",
+          "hiragana": "ひだり こしがまえ",
           "stance": "Heisoku-dachi",
           "stanceHiragana": "へいそくだち",
-          "description": "Bring the left foot back against the left foot in heisoku-dachi position, while bringing the 2 fists above the left hip, right fist standing above the right fist on the left (koshi-kamae)",
+          "description": "Bring the left foot back against the left foot in heisoku-dachi position, while bringing the 2 fists above the left hip, right fist standing above the right fist on the left (koshi-gamae)",
           "icon": "hand.wave.fill"
         }
       ]

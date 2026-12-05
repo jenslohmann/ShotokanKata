@@ -5,7 +5,7 @@
   "numberOfMoves": 27,
   "kataNumber": 4,
   "beltRank": "4_kyu",
-  "description": "Heian Yondan is the fourth kata in the Heian series with 27 movements and kiai on movements 13 and 25. The kata begins like Heian Nidan, but the movement is slow, and the blocks are performed with open hands (kaishu haiwan-uke). It also includes a downward block with both hands (gedan jūji-uke), elbow strike straight forward (mae-empi-uchi), wedge block (kakiwake-uke), and knee strike (hiza-uchi). It takes approximately 50 seconds to perform the kata.",
+  "description": "Heian Yondan is the fourth kata in the Heian series with 27 movements and kiai on movements 13 and 25. The kata begins like Heian Nidan, but the movement is slow, and the blocks are performed with open hands (kaishu haiwan-uke). It also includes a downward block with both hands (gedan jūji-uke), elbow strike straight forward (mae empi-uchi), wedge block (kakiwake-uke), and knee strike (hiza-uchi). It takes approximately 50 seconds to perform the kata.",
   "keyTechniques": [
     "Kaishu-haiwan-uke",
     "Gedan-jūji-uke",
@@ -20,7 +20,7 @@
     "Kakiwake-uke",
     "Oi-zuki",
     "Gyaku-zuki",
-    "Hiza-age-ate"
+    "Hiza age-ate"
   ],
   "referenceURL": "",
   "moves": [
@@ -124,12 +124,12 @@
     },
     {
       "sequence": 5,
-      "japaneseName": "Ryōken migi koshi kamae",
+      "japaneseName": "Ryōken migi koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Migi ashi-dachi",
           "stanceHiragana": "みぎ あしだち",
@@ -172,12 +172,12 @@
     },
     {
       "sequence": 8,
-      "japaneseName": "Ryōken hidari koshi kamae",
+      "japaneseName": "Ryōken hidari koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Hidari ashi-dachi",
           "stanceHiragana": "ひだり あしだち",
@@ -204,7 +204,7 @@
     },
     {
       "sequence": 10,
-      "japaneseName": "Hidariempi-uchi",
+      "japaneseName": "Hidari mae empi-uchi",
       "direction": "E",
       "subMoves": [
         {

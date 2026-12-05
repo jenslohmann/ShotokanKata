@@ -11,7 +11,7 @@
     "Kagi-zuki",
     "Yoko-fumikomi",
     "Haishu-uke",
-    "Mae-empi-uchi",
+    "Empi-uchi",
     "Nami-gaeshi",
     "Morote-uke"
   ],
@@ -53,23 +53,23 @@
     },
     {
       "sequence": 1,
-      "japaneseName": "Hidari-ashi mae-kōsa",
+      "japaneseName": "Hidari-ashi mae kōsa",
       "direction": "W",
       "subMoves": [
         {
           "order": 1,
           "technique": "Kao migi muki",
           "hiragana": "かお みぎむき",
-          "stance": "Hidari-ashi mae kōsa-dachi",
-          "stanceHiragana": "ひだりあし まえ こうさだち",
-          "description": "Keeping the upper body unchanged, look to the right, dropping the hip level and cross gent1y the left foot over the right foot, with all toes aligned together.",
+          "stance": "Hidari-ashi mae kōsa",
+          "stanceHiragana": "ひだりあし まえ こうさ",
+          "description": "Keeping the upper body unchanged, look to the right, dropping the hip level and cross gently the left foot over the right foot. Stand on the right foot with support of the left forefoot.",
           "icon": "figure.martial.arts"
         }
       ]
     },
     {
       "sequence": 2,
-      "japaneseName": "Migi yoko-fumikomi / Migi yoko-chūdan-kake-uke",
+      "japaneseName": "Migi yoko-fumikomi / Migi yoko chūdan kake-uke",
       "direction": "E",
       "subMoves": [
         {
@@ -83,7 +83,7 @@
         },
         {
           "order": 2,
-          "technique": "Migi yoko-chūdan-kake-uke",
+          "technique": "Migi yoko chūdan kake-uke",
           "hiragana": "みぎ よこ ちゅうだん かけうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
@@ -94,29 +94,29 @@
     },
     {
       "sequence": 3,
-      "japaneseName": "Hidari chūdan mae-empi-uchi",
+      "japaneseName": "Hidari chūdan mae empi-uchi",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari chūdan mae-empi-uchi",
+          "technique": "Hidari chūdan mae empi-uchi",
           "hiragana": "ひだり ちゅうだん まええんぴうち",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "On the spot, still in kiba-dachi, hit a left elbow (empi-uchi) in the open right hand. The hips remain in front.",
+          "description": "On the spot, still in kiba-dachi, upper body turns somewhat to the right. You hit a left elbow (empi-uchi) in the open right hand. The hips remain in front.",
           "icon": "hand.raised.fill"
         }
       ]
     },
     {
       "sequence": 4,
-      "japaneseName": "Ryōken migi koshi-kamae",
+      "japaneseName": "Ryōken migi koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryōken migi koshi-kamae",
-          "hiragana": "りょうけん みぎ こしかまえ",
+          "technique": "Ryōken migi koshi-gamae",
+          "hiragana": "りょうけん みぎ こしがまえ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Keeping the stance unchanged, look to the left. At the same time, bring both fists to the right hip, with the left fist on top of the right fist, back of the left fist facing forward, and back of the right fist facing downwards.",
@@ -135,7 +135,7 @@
           "hiragana": "ひだり げだんばらい",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Left lower level sweeping block",
+          "description": "Left lower level sweeping block. Left fist moves upward before the block to allow for a proper sweeping block.",
           "icon": "shield.fill"
         }
       ]
@@ -158,15 +158,15 @@
     },
     {
       "sequence": 7,
-      "japaneseName": "Migi-ashi mae kōsa-dachi",
+      "japaneseName": "Migi-ashi mae kōsa",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Migi-ashi mae kōsa-dachi",
-          "hiragana": "みぎあし まえ こうさだち",
-          "stance": "Migi-ashi mae kōsa-dachi",
-          "stanceHiragana": "みぎあし まえ こうさだち",
+          "technique": "Migi-ashi mae kōsa",
+          "hiragana": "みぎあし まえ こうさ",
+          "stance": "Migi-ashi mae kōsa",
+          "stanceHiragana": "みぎあし まえ こうさ",
           "description": "Keeping the upper body, the direction of the upper body, and the left foot position unchanged, maintain the hips leveled low, and cross gently the right foot over the left foot, with all toes aligned together.",
           "icon": "hand.raised.fill"
         }
@@ -199,22 +199,22 @@
     },
     {
       "sequence": 9,
-      "japaneseName": "Migi gedan-barai / Hidari jōdan nagashi-uke / Hidari jōdan uraken-uchi",
+      "japaneseName": "Migi gedan-uke / Hidari haiwan jōdan nagashi-uke / Hidari jōdan uraken-uchi",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Migi gedan-barai",
-          "hiragana": "みぎ げだんばらい",
+          "technique": "Migi gedan-uke",
+          "hiragana": "みぎ げだんうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Right lower level sweeping block",
+          "description": "Right lower level block",
           "icon": "shield.fill"
         },
         {
           "order": 2,
-          "technique": "Hidari jōdan nagashi-uke",
-          "hiragana": "ひだり じょうだん ながしうけ",
+          "technique": "Hidari haiwan jōdan nagashi-uke",
+          "hiragana": "ひだり はいわん じょうだん ながしうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Left upper level sweeping block",
@@ -242,7 +242,7 @@
           "hiragana": "かお ひだりむき",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Keeping the stance and the upper body position unchanged, look to the left.",
+          "description": "Keeping the stance and the upper body position unchanged, turn the head to the left.",
           "icon": "figure.martial.arts"
         }
       ]
@@ -258,7 +258,7 @@
           "hiragana": "ひだり なみがえし",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Turn the head to the left, make a kick sweep up the left foot (nami-gaeshi) to rest in kiba-dachi",
+          "description": "Make a kick sweep up the left foot (nami-gaeshi) to rest in kiba-dachi",
           "icon": "figure.martial.arts"
         },
         {
@@ -274,13 +274,13 @@
     },
     {
       "sequence": 12,
-      "japaneseName": "Kao hidari muki",
+      "japaneseName": "Kao migi muki",
       "direction": "E",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Kao hidari muki",
-          "hiragana": "かお ひだりむき",
+          "technique": "Kao migi muki",
+          "hiragana": "かお みぎむき",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Keeping the stance and the upper body position unchanged, look to the right.",
@@ -315,13 +315,13 @@
     },
     {
       "sequence": 14,
-      "japaneseName": "Ryōken migi koshi-kamae",
+      "japaneseName": "Ryōken migi koshi-gamae",
       "direction": "E",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryōken migi koshi-kamae",
-          "hiragana": "りょうけん みぎ こしかまえ",
+          "technique": "Ryōken migi koshi-gamae",
+          "hiragana": "りょうけん みぎ こしがまえ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Orient the head to the left, bring the 2 fists to the right hip",
@@ -348,12 +348,12 @@
     },
     {
       "sequence": 16,
-      "japaneseName": "Hidari yoko-chūdan-kake-uke",
+      "japaneseName": "Hidari yoko chūdan kake-uke",
       "direction": "W",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari yoko-chūdan-kake-uke",
+          "technique": "Hidari yoko chūdan kake-uke",
           "hiragana": "ひだり よこ ちゅうだん かけうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
@@ -364,12 +364,12 @@
     },
     {
       "sequence": 17,
-      "japaneseName": "Migi chūdan mae-empi-uchi",
+      "japaneseName": "Migi chūdan mae empi-uchi",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Migi chūdan mae-empi-uchi",
+          "technique": "Migi chūdan mae empi-uchi",
           "hiragana": "みぎ ちゅうだん まええんぴうち",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
@@ -380,13 +380,13 @@
     },
     {
       "sequence": 18,
-      "japaneseName": "Ryōken hidari koshi-kamae",
+      "japaneseName": "Ryōken hidari koshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryōken hidari koshi-kamae",
-          "hiragana": "りょうけん ひだり こしかまえ",
+          "technique": "Ryōken hidari koshi-gamae",
+          "hiragana": "りょうけん ひだり こしがまえ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Keeping the stance unchanged, look to the right. At the same time, bring both fists to the left hip, with the right fist on top of the left fist, back of the right fist facing forward, and back of the left fist facing downwards.",
@@ -428,15 +428,15 @@
     },
     {
       "sequence": 21,
-      "japaneseName": "Hidari-ashi mae-kōsa-dachi",
+      "japaneseName": "Hidari-ashi mae kōsa",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari-ashi mae-kōsa-dachi",
-          "hiragana": "ひだりあし まえ こうさだち",
-          "stance": "Hidari-ashi mae-kōsa-dachi",
-          "stanceHiragana": "ひだりあし まえ こうさだち",
+          "technique": "Hidari-ashi mae kōsa",
+          "hiragana": "ひだりあし まえ こうさ",
+          "stance": "Hidari-ashi mae kōsa",
+          "stanceHiragana": "ひだりあし まえ こうさ",
           "description": "Keeping the upper body, the direction of the upper body, and the right foot position unchanged, maintain the hips leveled low, and cross gently the left foot over the right foot, with all toes aligned together.",
           "icon": "hand.raised.fill"
         }
@@ -469,22 +469,22 @@
     },
     {
       "sequence": 23,
-      "japaneseName": "Hidari gedan-barai / Migi jōdan nagashi-uke / Migi jōdan uraken-uchi",
+      "japaneseName": "Hidari gedan-uke / Migi haiwan jōdan nagashi-uke / Migi jōdan uraken-uchi",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari gedan-barai",
-          "hiragana": "ひだり げだんばらい",
+          "technique": "Hidari gedan-uke",
+          "hiragana": "ひだり げだんうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Left lower level sweeping block",
+          "description": "Left lower level block",
           "icon": "shield.fill"
         },
         {
           "order": 2,
-          "technique": "Migi jōdan nagashi-uke",
-          "hiragana": "みぎ じょうだん ながしうけ",
+          "technique": "Migi haiwan jōdan nagashi-uke",
+          "hiragana": "みぎ はいわん じょうだん ながしうけ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Right upper level sweeping block",
@@ -585,13 +585,13 @@
     },
     {
       "sequence": 28,
-      "japaneseName": "Ryōken hidari koshi-kamae",
+      "japaneseName": "Ryōken hidari koshi-gamae",
       "direction": "E",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryōken hidari koshi-kamae",
-          "hiragana": "りょうけん ひだり こしかまえ",
+          "technique": "Ryōken hidari koshi-gamae",
+          "hiragana": "りょうけん ひだり こしがまえ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
           "description": "Orient the head to the right, bring the 2 fists to the left hip",

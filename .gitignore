@@ -1,0 +1,14 @@
+.idea/
+.claude/
+
+# Placeholders created by the Claude Code sandbox
+.bash_profile
+.bashrc
+.gitconfig
+.gitmodules
+.mcp.json
+.profile
+.ripgreprc
+.vscode
+.zprofile
+.zshrc

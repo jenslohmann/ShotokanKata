@@ -211,16 +211,16 @@
     },
     {
       "sequence": 10,
-      "japaneseName": "Ryō ken hidari koshi gamae",
+      "japaneseName": "Ryō ken hidari koshi-gamae",
       "direction": "E",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Hidari koshi gamae",
+          "technique": "Hidari koshi-gamae",
           "hiragana": "ひだり こしがまえ",
           "stance": "Hidari ashi-dachi",
           "stanceHiragana": "ひだり あしだち",
-          "description": "Pull up for keage - one leg stance on left leg, right foot at left knee, hands in koshi gamae on left side",
+          "description": "Pull up for keage - one leg stance on left leg, right foot at left knee, hands in koshi-gamae on left side",
           "icon": "figure.martial.arts"
         }
       ]
@@ -477,16 +477,16 @@
     },
     {
       "sequence": 26,
-      "japaneseName": "Ryō ken migi koshi kamae – hidari ken migi ken ue",
+      "japaneseName": "Ryō ken migi koshi-gamae – hidari ken migi ken ue",
       "direction": "E",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Migi ashi-dachi",
           "stanceHiragana": "みぎ あしだち",
-          "description": "Look 90 degrees to the left while pulling up for keage with left foot at right knee, hands in koshi gamae on right side",
+          "description": "Look 90 degrees to the left while pulling up for keage with left foot at right knee, hands in koshi-gamae on right side",
           "icon": "figure.martial.arts"
         }
       ]
@@ -539,11 +539,11 @@
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Migi ashi-dachi",
           "stanceHiragana": "みぎ あしだち",
-          "description": "Opposite direction pull up for keage with right foot at left knee, hands in koshi gamae on left side",
+          "description": "Opposite direction pull up for keage with right foot at left knee, hands in koshi-gamae on left side",
           "icon": "figure.martial.arts"
         }
       ]
@@ -900,11 +900,11 @@
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Hidari ashi-dachi",
           "stanceHiragana": "ひだり あしだち",
-          "description": "Pull up to koshi gamae, hands at left hip",
+          "description": "Pull up to koshi-gamae, hands at left hip",
           "icon": "figure.martial.arts"
         }
       ]
@@ -1021,11 +1021,11 @@
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi gamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Kiba-dachi",
           "stanceHiragana": "きばだち",
-          "description": "Look opposite - hands in koshi gamae on left side",
+          "description": "Look opposite - hands in koshi-gamae on left side",
           "icon": "figure.martial.arts"
         }
       ]

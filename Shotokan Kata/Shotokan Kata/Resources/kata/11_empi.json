@@ -76,16 +76,16 @@
     },
     {
       "sequence": 2,
-      "japaneseName": "Ryō ken hidari koshi-kamae",
+      "japaneseName": "Ryō ken hidari koshi-gamae",
       "direction": "NE",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Koshi-kamae",
+          "technique": "Koshi-gamae",
           "hiragana": "こしがまえ",
           "stance": "Hachiji-dachi",
           "stanceHiragana": "はちじだち",
-          "description": "Quickly up koshi-kamae (hands on right side) in shizentai. During the pull-up - gaze is held 45 degrees",
+          "description": "Quickly up koshi-gamae (hands on right side) in shizentai. During the pull-up - gaze is held 45 degrees",
           "icon": "figure.martial.arts"
         }
       ]
@@ -623,7 +623,7 @@
           "order": 1,
           "technique": "Migi gedan kamae",
           "hiragana": "みぎ げだんがまえ",
-          "stance": "Hidari kōkutsu-dachi, ",
+          "stance": "Hidari kōkutsu-dachi",
           "stanceHiragana": "ひだり こうくつだち",
           "description": "(Short) Yori-ashi into the center line to a hidari kōkutsu-dachi. Right hand into a gedan kamae (as if to give a low punch), and the left hand moves to the left hip",
           "icon": "figure.martial.arts"

@@ -257,13 +257,13 @@
     },
     {
       "sequence": 11,
-      "japaneseName": "Ryōken-ryōkoshi-kamae",
+      "japaneseName": "Ryōken-ryōkoshi-gamae",
       "direction": "N",
       "subMoves": [
         {
           "order": 1,
-          "technique": "Ryōken-ryōkoshi-kamae",
-          "hiragana": "りょうけん こし かまえ",
+          "technique": "Ryōken-ryōkoshi-gamae",
+          "hiragana": "りょうけん りょうこしがまえ",
           "stance": "Heisoku-dachi",
           "stanceHiragana": "へいそくだち",
           "description": "Slowly rotate 180° counter-clockwise, bring left foot to right foot, both fists firmly on hips",
